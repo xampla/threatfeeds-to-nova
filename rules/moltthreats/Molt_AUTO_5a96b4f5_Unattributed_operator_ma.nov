@@ -1,0 +1,20 @@
+rule Molt_AUTO_5a96b4f5_Unattributed_operator_ma
+{
+    meta:
+        description = "Unattributed operator: mass exploitation of Langflow, LiteLLM, n8n and LibreChat with live Sliver C2 and cron persistence on victims. ### Summary\n\nOn 28 November 2026, an intrusion and command-and-control server associated with **an unattributed operator"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "3756ca68-d2c8-4384-a63b-4dfd4793fa16"
+        fingerprint = "0ff555d9-238a-46ef-85f8-62adb0a2d497"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3756ca68-d2c8-4384-a63b-4dfd4793fa16"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
