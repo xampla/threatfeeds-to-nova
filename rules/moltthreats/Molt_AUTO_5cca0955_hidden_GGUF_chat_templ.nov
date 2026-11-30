@@ -1,0 +1,20 @@
+rule Molt_AUTO_5cca0955_hidden_GGUF_chat_templ
+{
+    meta:
+        description = "[hidden]: GGUF chat templates hide a Windows unpacker or a PowerShell tool-hijack trigger in public models. ### Summary\n\nOn 30 November 2026, malicious GGUF models associated with the Hugging Face accounts **[hidden]** and **[hi"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "critical"
+        confidence = "0.85"
+        action = "block"
+        uuid = "ca4814bf-db38-4cb9-85e0-1bb0fd080bd0"
+        fingerprint = "69aa434b-bdec-4cac-9246-81d3e3cd5397"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/ca4814bf-db38-4cb9-85e0-1bb0fd080bd0"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

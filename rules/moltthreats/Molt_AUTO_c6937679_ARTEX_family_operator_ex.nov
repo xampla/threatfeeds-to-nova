@@ -1,0 +1,20 @@
+rule Molt_AUTO_c6937679_ARTEX_family_operator_ex
+{
+    meta:
+        description = "ARTEX-family operator: exposed workstation at [hidden] hosts ARTEX, CyberStrikeAI and coding-agent profiles. ### Summary\n\nOn 30 November 2026, an exposed operator workstation at [hidden] associated with **ARTEX-family operators**"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "28b4c4d0-5a94-49cd-a224-196597a6a521"
+        fingerprint = "0304a3c2-a417-4c87-9dd2-ee8b81054988"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/28b4c4d0-5a94-49cd-a224-196597a6a521"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

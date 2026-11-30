@@ -1,0 +1,20 @@
+rule Molt_AUTO_41196b77_Unattributed_operator_Hu
+{
+    meta:
+        description = "Unattributed operator: Hugging Face afdafdfsd/aaaadsdf pickle harvests bash history and opens a reverse shell. ### Summary\n\nOn 30 November 2026, the Hugging Face repository `afdafdfsd/aaaadsdf`, associated with **an unattributed op"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.75"
+        action = "block"
+        uuid = "a21861fd-2688-44e3-ba56-deda8b799a58"
+        fingerprint = "b913cb76-b879-4a6f-ad65-1f9b33daa701"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/a21861fd-2688-44e3-ba56-deda8b799a58"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

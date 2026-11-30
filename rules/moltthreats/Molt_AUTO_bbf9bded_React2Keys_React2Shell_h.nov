@@ -1,0 +1,20 @@
+rule Molt_AUTO_bbf9bded_React2Keys_React2Shell_h
+{
+    meta:
+        description = "React2Keys: React2Shell harvest steals and live-validates LLM keys and Claude Code OAuth tokens. ### Summary\n\nOn 30 November 2026, the **React2Keys** credential-harvesting operation was identified through CloudSEK's r"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.75"
+        action = "log"
+        uuid = "5232a6c1-6a55-4240-a822-d5954272f5b5"
+        fingerprint = "efdaaa30-0b4b-42ea-8686-1d89709a2538"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/5232a6c1-6a55-4240-a822-d5954272f5b5"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

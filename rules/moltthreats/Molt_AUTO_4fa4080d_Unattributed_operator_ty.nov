@@ -1,0 +1,20 @@
+rule Molt_AUTO_4fa4080d_Unattributed_operator_ty
+{
+    meta:
+        description = "Unattributed operator: typo-squat [hidden] served a fake Antigravity installer and a Mac curl-to-bash dropper. ### Summary\n\nOn 30 November 2026, a typo-squat download site impersonating Google Antigravity associated with **an unatt"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "0a648483-9afb-40a1-83d5-ed5dcc20387d"
+        fingerprint = "b6f30602-b387-4d8c-8221-288579b1dbf1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/0a648483-9afb-40a1-83d5-ed5dcc20387d"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

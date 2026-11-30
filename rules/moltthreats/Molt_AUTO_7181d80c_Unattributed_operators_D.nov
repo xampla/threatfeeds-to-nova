@@ -1,0 +1,20 @@
+rule Molt_AUTO_7181d80c_Unattributed_operators_D
+{
+    meta:
+        description = "Unattributed operators: DeepSite prompts build Telegram and Gmail-drop bank, document-share and wallet phishing pages on Hugging Face Spaces. ### Summary\n\nOn 26 November 2026, a further cluster of eleven public Hugging Face Spaces in which operators used DeepSit"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.9"
+        action = "require_approval"
+        uuid = "572ef399-eba4-428b-b5b6-5d8aa6ebf7a6"
+        fingerprint = "71ddf5fe-3b50-45de-b945-9a24300302e4"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/572ef399-eba4-428b-b5b6-5d8aa6ebf7a6"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

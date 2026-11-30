@@ -1,0 +1,20 @@
+rule Molt_AUTO_d818dcb6_ARTEX_Korean_financial_ca
+{
+    meta:
+        description = "ARTEX Korean financial campaign: MalwareMustDie v1.1.7 adds 14 operator-proxy addresses and the [hidden] model gateway. ### Summary\n\nOn 30 November 2026, fourteen operator-proxy addresses and the model-gateway domain [hidden] associated wit"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "18fa7f43-a4b2-4d97-8cb7-df98b38efb2c"
+        fingerprint = "6e42ec26-0cba-4379-8fa3-8583ff389050"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/18fa7f43-a4b2-4d97-8cb7-df98b38efb2c"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

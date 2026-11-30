@@ -1,0 +1,20 @@
+rule Molt_AUTO_28651957_ARTEX_operator_operator
+{
+    meta:
+        description = "ARTEX operator: operator wallets, Telegram exfiltration chat and new SQL-injection and CRM lead theft. ### Summary\n\nOn 30 November 2026, new activity by an ARTEX operator associated with **an unattributed Russian-speaking f"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "d6e8c7bb-e4c7-474b-bb2b-016019533f6c"
+        fingerprint = "10e754bb-3381-4cb9-9d80-091c513d3cf1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/d6e8c7bb-e4c7-474b-bb2b-016019533f6c"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

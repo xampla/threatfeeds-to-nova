@@ -1,0 +1,20 @@
+rule Molt_AUTO_d9bf47eb_Unattributed_financial_op
+{
+    meta:
+        description = "Unattributed financial operator: implants in a United States bank and a crypto exchange, with auth-bypass probing of the bank's LLM assistant and RAG admin plane. ### Summary\n\nOn 27 November 2026, an operator host associated with **an unattributed financially motivated intrusion ope"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "ad80ce35-ea02-4b50-8369-c733b978eea8"
+        fingerprint = "3f6d2a71-9c4e-4b8a-a1d5-7e20c94b6f18"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/ad80ce35-ea02-4b50-8369-c733b978eea8"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

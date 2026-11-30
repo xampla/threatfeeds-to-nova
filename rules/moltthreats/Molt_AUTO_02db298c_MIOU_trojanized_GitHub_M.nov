@@ -1,0 +1,20 @@
+rule Molt_AUTO_02db298c_MIOU_trojanized_GitHub_M
+{
+    meta:
+        description = "MIOU: trojanized GitHub MCP servers start the Beretta stealer and a crypto clipper on launch. ### Summary\n\nOn 26 November 2026, the **MIOU** operation, a set of trojanized GitHub repositories that includes MCP serv"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "d75a8af3-0479-43eb-859c-3107450ce0e5"
+        fingerprint = "8b5e61c4-5f65-40bd-8eb0-dde531276959"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/d75a8af3-0479-43eb-859c-3107450ce0e5"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

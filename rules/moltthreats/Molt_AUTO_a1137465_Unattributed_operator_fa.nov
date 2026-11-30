@@ -1,0 +1,23 @@
+rule Molt_AUTO_a1137465_Unattributed_operator_fa
+{
+    meta:
+        description = "Unattributed operator: fake Cursor Pro machine-verification ClickFix page delivers a Rust stealer that exfiltrates to Telegram. ### Summary\n\nOn 30 November 2026, a fake Cursor Pro licence page and the Windows stealer it delivers, associated with **"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "7e001b5c-4c8d-4035-a890-678c4b05747a"
+        fingerprint = "5c4062ed-5a9b-46de-ba75-ca7ae29fcf6a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7e001b5c-4c8d-4035-a890-678c4b05747a"
+
+    keywords:
+        $ioc1 = "Cursor PRO Machine Verification"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

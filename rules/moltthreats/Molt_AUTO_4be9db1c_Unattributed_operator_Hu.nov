@@ -1,0 +1,20 @@
+rule Molt_AUTO_4be9db1c_Unattributed_operator_Hu
+{
+    meta:
+        description = "Unattributed operator: Hugging Face antarge/minilm-finetuned pickle spawns a shell while posing as MiniLM. ### Summary\n\nOn 30 November 2026, the Hugging Face repository `antarge/minilm-finetuned`, associated with **an unattribu"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "925f8cee-0140-4a8e-bce6-a25071ef286c"
+        fingerprint = "da18976c-92ff-480a-b2be-8310b8bd5a3b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/925f8cee-0140-4a8e-bce6-a25071ef286c"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

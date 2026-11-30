@@ -1,0 +1,20 @@
+rule Molt_AUTO_a3fc9a41_Unattributed_operator_Hu
+{
+    meta:
+        description = "Unattributed operator: Hugging Face sglang-* models from innocent-charles execute pickle code and drop a Sliver implant. ### Summary\n\nOn 30 November 2026, 39 Hugging Face repositories named `sglang-*` under the account `innocent-charles`, as"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "134762d4-dee5-46d4-870d-f193ff6a90d6"
+        fingerprint = "bcdeaaa7-ab5c-4e99-bf23-475cc7c2cd7c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/134762d4-dee5-46d4-870d-f193ff6a90d6"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

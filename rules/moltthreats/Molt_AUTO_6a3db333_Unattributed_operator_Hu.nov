@@ -1,0 +1,20 @@
+rule Molt_AUTO_6a3db333_Unattributed_operator_Hu
+{
+    meta:
+        description = "Unattributed operator: Hugging Face LQCTestingSpace/lqc_model pickle opens a reverse shell. ### Summary\n\nOn 30 November 2026, the Hugging Face repository `LQCTestingSpace/lqc_model`, associated with **an unattrib"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "be92f901-7b29-45e8-8b28-a85f94c23d30"
+        fingerprint = "86268117-29a5-4bc9-ae41-62306af253be"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/be92f901-7b29-45e8-8b28-a85f94c23d30"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

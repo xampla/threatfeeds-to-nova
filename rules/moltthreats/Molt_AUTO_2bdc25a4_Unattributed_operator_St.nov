@@ -1,0 +1,20 @@
+rule Molt_AUTO_2bdc25a4_Unattributed_operator_St
+{
+    meta:
+        description = "Unattributed operator: Strix and Cairn agents steal 737,793 cards from payment processors. ### Summary\n\nOn 30 November 2026, a financially motivated card-theft operation that used Strix and Cairn agents associat"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "1267f73b-ec00-4c65-acfa-fa7478868100"
+        fingerprint = "3cfd5c56-f444-46a3-a195-b97e64ce0b81"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/1267f73b-ec00-4c65-acfa-fa7478868100"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

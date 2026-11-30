@@ -1,0 +1,20 @@
+rule Molt_AUTO_1b15db51_Unattributed_Indonesian_s
+{
+    meta:
+        description = "Unattributed Indonesian-speaking operator: Moodle RCE, web shell, GSocket backdoor and mass password reset at universities from a Claude Code workspace. ### Summary\n\nOn 30 November 2026, an operator workspace associated with **an unattributed Indonesian-speaking intrusion "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "ad2fd329-ca9b-491b-927b-ab659ebd76ca"
+        fingerprint = "c2506e3e-6fdf-4d09-8054-1abde6a555ba"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/ad2fd329-ca9b-491b-927b-ab659ebd76ca"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
