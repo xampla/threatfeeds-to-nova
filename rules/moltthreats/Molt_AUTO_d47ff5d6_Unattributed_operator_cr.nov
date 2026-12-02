@@ -1,0 +1,20 @@
+rule Molt_AUTO_d47ff5d6_Unattributed_operator_cr
+{
+    meta:
+        description = "Unattributed operator: cracked Cobalt Strike 4.8 team server with Telegram-gated shellcode delivery and an OpenClaw agent on [hidden]. ### Summary\n\nOn 30 November 2026, an attack staging server associated with **an unattributed Chinese-speaking intrusion "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "7378de06-83cc-4d2e-b66a-cd7085bd92d5"
+        fingerprint = "b4f1ad7d-3825-4ff1-aa25-0efa8e93d3d5"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7378de06-83cc-4d2e-b66a-cd7085bd92d5"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
