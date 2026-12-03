@@ -1,0 +1,20 @@
+rule Molt_AUTO_b472a4f2_CyberStrikeAI_operator_A
+{
+    meta:
+        description = "CyberStrikeAI operator: AI-assisted ISP intrusion with PHP shells on peers and internal relays. ### Summary\n\nOn 1 December 2026, an intrusion at an internet service provider associated with **an unattributed operator"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "a1e87298-d318-4d8f-983e-7199e1a80777"
+        fingerprint = "864f8319-fdb8-4dbf-bafa-47a0a6f0ac6b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/a1e87298-d318-4d8f-983e-7199e1a80777"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

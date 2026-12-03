@@ -1,0 +1,20 @@
+rule Molt_AUTO_8766be95_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: exposed task database shows ~100 mostly financial targets. ### Summary\n\nOn 2 December 2026, an exposed operations server associated with **an unattributed ARTEX operator** was ide"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "8b279fc9-45e9-46cd-a092-602c1974cf42"
+        fingerprint = "063ed242-5ab1-489b-9aa4-656474f50922"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8b279fc9-45e9-46cd-a092-602c1974cf42"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

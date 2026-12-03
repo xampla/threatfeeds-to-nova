@@ -1,0 +1,20 @@
+rule Molt_AUTO_e9147d2e_Rhysida_affiliate_OpenCo
+{
+    meta:
+        description = "Rhysida affiliate: OpenCode agent with re-entry prompts and on-disk memory runs intrusions. ### Summary\n\nOn 29 November 2026, an exposed staging server belonging to a **Rhysida ransomware affiliate** was identifi"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "0daeb39e-7106-4d02-ab3f-83189e612ce2"
+        fingerprint = "01dc80e9-9db6-436d-969a-a985fa8b6aa2"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/0daeb39e-7106-4d02-ab3f-83189e612ce2"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

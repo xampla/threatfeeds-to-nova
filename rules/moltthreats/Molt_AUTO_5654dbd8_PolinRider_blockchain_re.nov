@@ -1,0 +1,20 @@
+rule Molt_AUTO_5654dbd8_PolinRider_blockchain_re
+{
+    meta:
+        description = "PolinRider: blockchain-resolved Node RAT persists inside Google Antigravity, Cursor and VS Code startup files. ### Summary\n\nOn 26 November 2026, persistence code that rewrites the startup files of Google Antigravity, Cursor and VS "
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "require_approval"
+        uuid = "e506a13f-001b-42f3-978e-091d36527049"
+        fingerprint = "351675e1-3005-4640-8b52-b3fcc1604459"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/e506a13f-001b-42f3-978e-091d36527049"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

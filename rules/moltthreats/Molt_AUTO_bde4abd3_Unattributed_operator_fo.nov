@@ -1,0 +1,20 @@
+rule Molt_AUTO_bde4abd3_Unattributed_operator_fo
+{
+    meta:
+        description = "Unattributed operator: fourth star-farmed GitHub lure wave poses as Claude Code, Antigravity CLI and Windsurf to push ClickFix stealer. ### Summary\n\nOn 1 December 2026, a fourth wave of star-farmed fake-download repositories on GitHub associated with **an "
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "c95323e2-b024-45ee-9982-c6aff93d1e89"
+        fingerprint = "186223a8-4e33-41a8-b715-2f2a84ebcbeb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c95323e2-b024-45ee-9982-c6aff93d1e89"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
