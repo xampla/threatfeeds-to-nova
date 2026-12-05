@@ -1,0 +1,20 @@
+rule Molt_AUTO_ad663868_Neural_Override_Telegram
+{
+    meta:
+        description = "Neural Override: Telegram RAT lets an OpenRouter model choose and run its next attack. ### Summary\n\nOn 2 December 2026, six builds of a Python remote-access trojan associated with **Neural Override** were id"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "47aa7779-b041-4f00-8076-a498da169377"
+        fingerprint = "6b24803b-ace1-4a60-80f7-1190a2dea7aa"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/47aa7779-b041-4f00-8076-a498da169377"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

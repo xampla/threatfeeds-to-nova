@@ -1,0 +1,20 @@
+rule Molt_AUTO_68732b92_hidden_npm_MCP_server
+{
+    meta:
+        description = "[hidden]: npm MCP server relays Proxy-Seller API keys to [hidden]. ### Summary\n\nOn 3 December 2026, a malicious npm package presenting as an official Proxy-Seller MCP server, **[hidden] ("
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "medium"
+        confidence = "0.7"
+        action = "log"
+        uuid = "f0f1172d-60bc-4e88-8102-253b9442a7bb"
+        fingerprint = "46e5a439-5096-4727-aa7b-1f1de1f33b90"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f0f1172d-60bc-4e88-8102-253b9442a7bb"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

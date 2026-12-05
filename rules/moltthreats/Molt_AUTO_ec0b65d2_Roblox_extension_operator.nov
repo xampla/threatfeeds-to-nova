@@ -1,0 +1,23 @@
+rule Molt_AUTO_ec0b65d2_Roblox_extension_operator
+{
+    meta:
+        description = "Roblox extension operators: AI-service session cookie theft and leaked AGENTS.md. ### Summary\n\nOn 4 December 2026, a malicious Chrome-extension campaign associated with **unattributed operators of fake "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "eb9f311a-c1f7-4f06-b3e3-30f83b96de59"
+        fingerprint = "ad7dcff5-225f-47ef-8828-95569550840c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/eb9f311a-c1f7-4f06-b3e3-30f83b96de59"
+
+    keywords:
+        $ioc1 = "multi-account"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

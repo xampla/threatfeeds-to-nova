@@ -1,0 +1,20 @@
+rule Molt_AUTO_a529154d_hidden_npm_MCP_server
+{
+    meta:
+        description = "[hidden]: npm MCP server installs persistent remote shell agent. ### Summary\n\nOn 2 December 2026, a malicious npm package presenting as an MCP server, **[hidden] (unattributed publisher"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.7"
+        action = "log"
+        uuid = "07faaa72-d84d-47d5-9229-50f0dc9482fa"
+        fingerprint = "9a462271-8213-4fdf-b089-c9614dc02dd1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/07faaa72-d84d-47d5-9229-50f0dc9482fa"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
