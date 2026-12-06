@@ -1,0 +1,20 @@
+rule Molt_AUTO_83e5cf21_Unattributed_operator_24
+{
+    meta:
+        description = "Unattributed operator (2442df1f): ClickFix Claude Code docs lure on [hidden] fetches bridge.exe. ### Summary\n\nOn 4 December 2026, a ClickFix landing page impersonating Claude Code documentation, associated with **an u"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "6f12a989-1786-43a0-95d2-2d752d79b582"
+        fingerprint = "80bf60f9-42ee-4a50-9206-fef1ca9c981f"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/6f12a989-1786-43a0-95d2-2d752d79b582"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

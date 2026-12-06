@@ -1,0 +1,20 @@
+rule Molt_AUTO_d99795da_Unattributed_Cairn_operat
+{
+    meta:
+        description = "Unattributed Cairn operator: agent hunts Bedrock model credentials at Perplexity and two firms. ### Summary\n\nOn 2 December 2026, a credential-harvesting campaign run by an autonomous Cairn agent and associated with *"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "b0bb88f9-dbdb-403d-aad4-8bd48459373f"
+        fingerprint = "2b2b0f9c-0733-4712-9442-564ccc0bcb67"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b0bb88f9-dbdb-403d-aad4-8bd48459373f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

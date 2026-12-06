@@ -1,0 +1,20 @@
+rule Molt_AUTO_e54f5cf3_Unattributed_operator_Go
+{
+    meta:
+        description = "Unattributed operator: Google Ads for fake Claude Code, Codex and Homebrew installers lead to a ClickFix zsh loader on macOS. ### Summary\n\nOn 5 December 2026, Google Ads lures for fake **Claude Code**, **Codex** and **Homebrew** installers, assoc"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "591657de-87fb-46f1-86fa-e1e6c1a7678d"
+        fingerprint = "f061fba4-ddbe-42ba-8692-5f8f1448e37b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/591657de-87fb-46f1-86fa-e1e6c1a7678d"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

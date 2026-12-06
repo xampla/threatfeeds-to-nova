@@ -1,0 +1,20 @@
+rule Molt_AUTO_6ca7d43c_WHTNS_RAT_Windows_trojan
+{
+    meta:
+        description = "WHTNS RAT: Windows trojan sends operator prompts to Codex and Antigravity and reads their saved conversations. ### Summary\n\nOn 5 December 2026, a Windows remote access trojan named **WHTNS** (WHTNS Remote Access Toolbox) was identi"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "c3e3bd14-c2cf-4f3f-9512-57395e0c0dc8"
+        fingerprint = "1e08ff33-101b-42ac-b2e2-4b4c253232d8"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c3e3bd14-c2cf-4f3f-9512-57395e0c0dc8"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

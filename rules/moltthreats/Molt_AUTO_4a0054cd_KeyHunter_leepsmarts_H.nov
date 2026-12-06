@@ -1,0 +1,20 @@
+rule Molt_AUTO_4a0054cd_KeyHunter_leepsmarts_H
+{
+    meta:
+        description = "KeyHunter (leepsmarts): Hermes Agent and OpenClaw Telegram bots drive LLM API key harvesting and university fraud. ### Summary\n\nOn 5 December 2026, the **KeyHunter** operation of the actor handle leepsmarts was identified through SOCRa"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.75"
+        action = "log"
+        uuid = "61425bab-4a99-42be-90e0-0e7eba2411c3"
+        fingerprint = "f53f8f88-889f-49c2-b9c0-d325cca29fee"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/61425bab-4a99-42be-90e0-0e7eba2411c3"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
