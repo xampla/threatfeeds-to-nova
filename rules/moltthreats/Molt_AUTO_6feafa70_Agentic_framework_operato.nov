@@ -1,0 +1,20 @@
+rule Molt_AUTO_6feafa70_Agentic_framework_operato
+{
+    meta:
+        description = "Agentic framework operators: Arctic Wolf user agents, ARTEX web shells and seven framework IPs. ### Summary\n\nOn 2 December 2026, intrusion activity and infrastructure associated with **operators of the ARTEX, PentAGI"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "fa33dd25-5809-42c1-b989-6bf0b57bd5ed"
+        fingerprint = "f9123689-55a0-4c55-897a-68fb712c8f51"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/fa33dd25-5809-42c1-b989-6bf0b57bd5ed"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

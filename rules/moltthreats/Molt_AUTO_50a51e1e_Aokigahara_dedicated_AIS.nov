@@ -1,0 +1,20 @@
+rule Molt_AUTO_50a51e1e_Aokigahara_dedicated_AIS
+{
+    meta:
+        description = "Aokigahara: dedicated AISessions collection of Claude, Codex, Cursor and other AI credentials. ### Summary\n\nOn 5 December 2026, the **Aokigahara** Windows infostealer was identified through Check Point Research's re"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "6dfd5f15-b538-49bb-98f2-979e751cb1d6"
+        fingerprint = "0dc34d91-d6be-46e8-bcfe-000171e62c9a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/6dfd5f15-b538-49bb-98f2-979e751cb1d6"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
