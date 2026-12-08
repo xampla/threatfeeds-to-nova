@@ -1,0 +1,20 @@
+rule Molt_AUTO_983e40c6_knaithe_KnYuan_operator
+{
+    meta:
+        description = "knaithe / KnYuan operator: Hermes Agent with DeepSeek, godmode and FOFA skills runs autonomous exploit cycles over Telegram, beside Claude Code, Codex and Qwen Code with approvals disabled. ### Summary\n\nOn 30 July 2026, a Chinese-speaking operator using the aliases **knaithe** and **KnYuan** was identified th"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "47824175-b152-43ec-a05b-908bcb3a2054"
+        fingerprint = "3df9d913-6ec7-41f9-8210-4e4aa6257720"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/47824175-b152-43ec-a05b-908bcb3a2054"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

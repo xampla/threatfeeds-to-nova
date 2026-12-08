@@ -1,0 +1,23 @@
+rule Molt_AUTO_f96d8157_ARTEX_operators_Huntress
+{
+    meta:
+        description = "ARTEX operators: Huntress incidents leave artx files, zz JSPs and intent IDs. ### Summary\n\nOn 7 December 2026, endpoint artifacts associated with **operators of the ARTEX agentic offensive framework"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.7"
+        action = "log"
+        uuid = "47679376-ba1a-43e5-8ab8-1a6b98c5be04"
+        fingerprint = "96281d04-651d-45f6-b6d9-b899f0a42667"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/47679376-ba1a-43e5-8ab8-1a6b98c5be04"
+
+    keywords:
+        $ioc1 = "s report of 7 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

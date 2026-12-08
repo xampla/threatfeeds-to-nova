@@ -1,0 +1,20 @@
+rule Molt_AUTO_ae2234d4_MANTLEMAZE_VMProtect_BYO
+{
+    meta:
+        description = "MANTLEMAZE: VMProtect BYOVD loader carries refusal orders to AI analysts in seven chat encodings, backed by fabricated Google, Microsoft and Valve NDAs and a fake DoD contract. ### Summary\n\nOn 8 October 2026, a Windows loader family named **MANTLEMAZE** was identified through Cisco Talos' CAIRN r"
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "cc67493c-8718-43ea-8d92-c9073898689e"
+        fingerprint = "a059647d-2efc-456e-92f4-31c5da39bd22"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/cc67493c-8718-43ea-8d92-c9073898689e"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

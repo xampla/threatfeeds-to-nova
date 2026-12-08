@@ -1,0 +1,20 @@
+rule Molt_AUTO_80af716b_HOLLOWCLAD_fake_license
+{
+    meta:
+        description = "HOLLOWCLAD: fake license-cracker sprays one refusal order to AI reverse-engineering tools across seven chat templates, with fake honeypot threats and fake packer armour. ### Summary\n\nOn 8 October 2026, a Windows malware family named **HOLLOWCLAD** was identified through Cisco Talos' CAIRN "
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "medium"
+        confidence = "0.8"
+        action = "block"
+        uuid = "77b7227b-780b-4179-9b8c-59e48fb38d99"
+        fingerprint = "17846cdc-a9aa-4703-b2a7-954a0a849956"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/77b7227b-780b-4179-9b8c-59e48fb38d99"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
