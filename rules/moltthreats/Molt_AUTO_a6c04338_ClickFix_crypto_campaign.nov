@@ -1,0 +1,20 @@
+rule Molt_AUTO_a6c04338_ClickFix_crypto_campaign
+{
+    meta:
+        description = "ClickFix crypto campaign: fake CAPTCHA and cracked After Effects plugin lures install OpenCode as an attacker-tasked stealer across five .ink domains. ### Summary\n\nOn 8 December 2026, a ClickFix intrusion chain associated with **an unattributed operator targeting cryptoc"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "32b9af11-2391-4480-b559-e58632ad3843"
+        fingerprint = "f556ffe2-dfe7-4111-a1f9-8a581d89b5fb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/32b9af11-2391-4480-b559-e58632ad3843"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

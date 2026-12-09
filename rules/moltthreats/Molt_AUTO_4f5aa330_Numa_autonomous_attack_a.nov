@@ -1,0 +1,24 @@
+rule Molt_AUTO_4f5aa330_Numa_autonomous_attack_a
+{
+    meta:
+        description = "Numa: autonomous attack agent breaches and backdoors a Ukrainian municipal hosting platform and sprays retail and Plesk logins. ### Summary\n\nOn 18 November 2026, a breach within an intrusion campaign running since at least 6 October 2026 and associ"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "94425af0-ee79-4c50-8daf-c646640034ea"
+        fingerprint = "2fc48f32-9455-4000-91cf-3260030c0b73"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/94425af0-ee79-4c50-8daf-c646640034ea"
+
+    keywords:
+        $ioc1 = "Numa Pentest"
+        $ioc2 = "s report of 23 November 2026 on the operator"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
