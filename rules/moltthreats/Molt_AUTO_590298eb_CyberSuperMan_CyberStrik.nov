@@ -1,0 +1,24 @@
+rule Molt_AUTO_590298eb_CyberSuperMan_CyberStrik
+{
+    meta:
+        description = "CyberSuperMan: CyberStrikeAI agent ran a 54-hour intrusion into a South American lender. ### Summary\n\nOn 10 December 2026, an AI-run intrusion into a South American non-bank lender associated with **CyberSuper"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "9f4dd37b-4729-416a-bfd7-5fc3fbafe547"
+        fingerprint = "ad0092e0-ebe2-4fdb-a38c-3c7a8514d1eb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/9f4dd37b-4729-416a-bfd7-5fc3fbafe547"
+
+    keywords:
+        $ioc1 = "s report of 10 December 2026, "
+        $ioc2 = "scoped engagement"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

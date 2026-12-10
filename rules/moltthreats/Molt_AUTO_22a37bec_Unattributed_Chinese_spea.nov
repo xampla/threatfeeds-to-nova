@@ -1,0 +1,20 @@
+rule Molt_AUTO_22a37bec_Unattributed_Chinese_spea
+{
+    meta:
+        description = "Unattributed Chinese-speaking Cairn operator: DeepSeek-Flash-Cyber agents breach government sites and hunt crypto wallet keys, with SNOWLIGHT and VSHELL fallback. ### Summary\n\nOn 9 December 2026, a September to November 2026 campaign associated with **an unattributed Chinese-speakin"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "911277ae-e4b7-4e10-9c43-b71f2dccfd34"
+        fingerprint = "44558878-2083-4536-ae5b-d1ad0a2d43c7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/911277ae-e4b7-4e10-9c43-b71f2dccfd34"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

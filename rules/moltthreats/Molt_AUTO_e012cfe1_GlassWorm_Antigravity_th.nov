@@ -1,0 +1,23 @@
+rule Molt_AUTO_e012cfe1_GlassWorm_Antigravity_th
+{
+    meta:
+        description = "GlassWorm: Antigravity-themed Open VSX extensions used as sleeper loaders for GitHub-hosted VSIX malware. ### Summary\n\nOn 13 March 2026, malicious Open VSX extensions impersonating Google Antigravity tooling associated with **"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "165498ca-0b77-4c68-a75b-215454bdf2e9"
+        fingerprint = "59fb2607-fb9f-46c8-b796-7ecd701fa408"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/165498ca-0b77-4c68-a75b-215454bdf2e9"
+
+    keywords:
+        $ioc1 = "s reports of 13 March and 25 April 2026 and Checkmarx Zero"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

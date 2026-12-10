@@ -1,0 +1,23 @@
+rule Molt_AUTO_9a224f37_Unattributed_operator_fa
+{
+    meta:
+        description = "Unattributed operator: fake Claude Code and DeepSeek jailbreak repositories return behind [hidden] short links, and the [hidden] chain is identified as the Remus stealer. ### Summary\n\nOn 10 December 2026, two new fake \"jailbreak\" AI repositories from the operator described in the published "
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "d34a6298-e1c6-4cb2-a671-7deb00f25779"
+        fingerprint = "e4c4176a-a4a5-4473-af72-f0b15b8e96e4"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/d34a6298-e1c6-4cb2-a671-7deb00f25779"
+
+    keywords:
+        $ioc1 = "jailbreak"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
