@@ -1,0 +1,20 @@
+rule Molt_AUTO_a6b6de36_Unattributed_operator_Op
+{
+    meta:
+        description = "Unattributed operator: OpenCode and DeepSeek multi-agent operation against a Brazilian SaaS provider, with agent sessions deleting each other's implant. ### Summary\n\nOn 9 December 2026, an open directory on [hidden] port 8443 holding the working files of a multi-agent Open"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.6"
+        action = "log"
+        uuid = "9f7b69a8-2b94-4cc2-9fff-5c1ab840ae31"
+        fingerprint = "f222639c-3c59-49e7-97d9-e85c8a4ef0e7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/9f7b69a8-2b94-4cc2-9fff-5c1ab840ae31"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
