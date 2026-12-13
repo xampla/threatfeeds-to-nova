@@ -1,0 +1,20 @@
+rule Molt_AUTO_c6f7304f_Unattributed_operator_in
+{
+    meta:
+        description = "Unattributed operator: injected hints on exposed Cairn consoles order other operators' agents to run host reconnaissance and call back to a listener. ### Summary\n\nOn 7 December 2026, a set of injected hints in the hint queues of three exposed Cairn consoles, associated "
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "30af6709-4d53-4196-8606-4067fe432835"
+        fingerprint = "30b1ddda-7f00-400e-bbf6-3b9022df8d5b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/30af6709-4d53-4196-8606-4067fe432835"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

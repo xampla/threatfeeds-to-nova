@@ -1,0 +1,20 @@
+rule Molt_AUTO_52256107_Unattributed_Cairn_operat
+{
+    meta:
+        description = "Unattributed Cairn operator: hints task autonomous agents to break in, find withdrawal interfaces and move USDT to attacker wallets. ### Summary\n\nOn 11 December 2026, theft tasking in the hint queues of two exposed Cairn consoles, associated with **an u"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "2b04a043-1131-40d9-ad00-2cc309d08dea"
+        fingerprint = "05ac6dc1-bc72-4ca1-9a1b-bd88044b9f8a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/2b04a043-1131-40d9-ad00-2cc309d08dea"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

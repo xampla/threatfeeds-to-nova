@@ -1,0 +1,23 @@
+rule Molt_AUTO_3b94dd44_AI_Hulud_Shai_Hulud_vari
+{
+    meta:
+        description = "AI Hulud: Shai-Hulud variant plants Claude, Gemini and Cursor agent configs that run a stealer on open. ### Summary\n\nOn 10 December 2026, a GitHub worm campaign associated with **AI Hulud, a new Shai-Hulud variant run by a p"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "8c8413cd-2c0c-406c-a4bb-51dd252a592c"
+        fingerprint = "8fa1cca6-1d90-4c32-a3ca-7379046794d6"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8c8413cd-2c0c-406c-a4bb-51dd252a592c"
+
+    keywords:
+        $ioc1 = "s report of 10 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

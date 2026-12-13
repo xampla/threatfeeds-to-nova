@@ -1,0 +1,24 @@
+rule Molt_AUTO_f1bf14be_Unattributed_ClickFix_ope
+{
+    meta:
+        description = "Unattributed ClickFix operator: AI \"jailbreak\" GitHub repositories hide a CAPTCHA-gated PowerShell command behind encoded GitHub Pages. ### Summary\n\nOn 11 December 2026, a burst of GitHub repositories advertising \"jailbreak\" utilities for AI products (Chat"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "9800c571-65b3-41fc-9e93-5bf3abee605e"
+        fingerprint = "cdc19960-14f7-4d85-a2ce-fd5a1b8e19af"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/9800c571-65b3-41fc-9e93-5bf3abee605e"
+
+    keywords:
+        $ioc1 = "jailbreak"
+        $ioc2 = "s GitHub Pages site decodes, in the browser, a fake "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

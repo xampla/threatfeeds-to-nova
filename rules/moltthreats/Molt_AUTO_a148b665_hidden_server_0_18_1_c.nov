@@ -1,0 +1,24 @@
+rule Molt_AUTO_a148b665_hidden_server_0_18_1_c
+{
+    meta:
+        description = "[hidden]-server 0.18.1: compromised MCP server release drops macOS and Windows malware on client start. ### Summary\n\nOn 10 December 2026, a compromised release of the legitimate community MCP server **[hidden]-server** (vers"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "632ab75e-410c-4ff3-8ff4-61fe3d98bd2d"
+        fingerprint = "46779312-0980-4bec-929d-79a945688eb5"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/632ab75e-410c-4ff3-8ff4-61fe3d98bd2d"
+
+    keywords:
+        $ioc1 = "s report of 10 December 2026, "
+        $ioc2 = "s GitHub account ran the project"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

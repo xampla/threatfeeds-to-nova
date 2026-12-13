@@ -1,0 +1,24 @@
+rule Molt_AUTO_3ee89135_Unattributed_operator_fa
+{
+    meta:
+        description = "Unattributed operator: fake \"WormGPT Desktop Client\" GitHub repository sends readers to an installer detected as the Warden stealer. ### Summary\n\nOn 11 December 2026, a GitHub repository advertising a \"WormGPT Desktop Client\" for Windows, associated wit"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "7b68426e-f6d9-4945-a147-66d9a9d9e47c"
+        fingerprint = "55e364ab-ee85-4ec1-9dfc-ad54c2da1e4a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7b68426e-f6d9-4945-a147-66d9a9d9e47c"
+
+    keywords:
+        $ioc1 = "WormGPT Desktop Client"
+        $ioc2 = "desktop client"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
