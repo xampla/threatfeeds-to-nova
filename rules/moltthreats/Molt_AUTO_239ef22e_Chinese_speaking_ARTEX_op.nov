@@ -1,0 +1,23 @@
+rule Molt_AUTO_239ef22e_Chinese_speaking_ARTEX_op
+{
+    meta:
+        description = "Chinese-speaking ARTEX operator: NemesIIS web-shells on 81 U.S. government servers in 13 hours. ### Summary\n\nOn 11 December 2026, a web-shell campaign against U.S. government IIS servers associated with **a Chinese-s"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "5d508cc2-35c8-491a-945c-c501c43c780f"
+        fingerprint = "8323adff-fce6-4031-8013-5e592f4f24eb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/5d508cc2-35c8-491a-945c-c501c43c780f"
+
+    keywords:
+        $ioc1 = "s report of 11 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

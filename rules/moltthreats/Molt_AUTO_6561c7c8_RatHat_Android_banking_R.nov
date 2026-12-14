@@ -1,0 +1,23 @@
+rule Molt_AUTO_6561c7c8_RatHat_Android_banking_R
+{
+    meta:
+        description = "RatHat: Android banking RAT uses Gemini 2.5 Flash-Lite to navigate Settings for ADB takeover. ### Summary\n\nOn 12 December 2026, an Android malware campaign associated with **RatHat** was identified through CyberXTr"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "e0f9e179-f2c6-4044-8d4c-346c1e4d12da"
+        fingerprint = "8d3291af-5700-4df4-9f2b-f124bac8bd77"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/e0f9e179-f2c6-4044-8d4c-346c1e4d12da"
+
+    keywords:
+        $ioc1 = "s report of 12 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
