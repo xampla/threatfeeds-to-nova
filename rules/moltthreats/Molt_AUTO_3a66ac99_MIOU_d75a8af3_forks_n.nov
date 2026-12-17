@@ -1,0 +1,23 @@
+rule Molt_AUTO_3a66ac99_MIOU_d75a8af3_forks_n
+{
+    meta:
+        description = "MIOU (d75a8af3): forks, new uploads and MCP directories keep fake MCP servers live. ### Summary\n\nOn 4 December 2026, post-disclosure activity and earlier delivery infrastructure of the **MIOU** operation "
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "4bafe7c4-0c70-411f-8db4-b003ba239e61"
+        fingerprint = "1a6c4579-f247-4214-9087-65f10a0e89f1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/4bafe7c4-0c70-411f-8db4-b003ba239e61"
+
+    keywords:
+        $ioc1 = "s report of 4 December 2026, which builds on Apiiro"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

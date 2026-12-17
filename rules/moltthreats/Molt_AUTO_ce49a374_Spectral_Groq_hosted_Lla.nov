@@ -1,0 +1,23 @@
+rule Molt_AUTO_ce49a374_Spectral_Groq_hosted_Lla
+{
+    meta:
+        description = "Spectral: Groq-hosted Llama generates commands to disable Defender and persist. ### Summary\n\nOn 14 December 2026, two related samples of an LLM-orchestrated Windows agent named **Spectral** were ident"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "medium"
+        confidence = "0.7"
+        action = "block"
+        uuid = "87371fba-feb4-4a56-be47-bb8da45ec69f"
+        fingerprint = "bdfc21e3-5425-4e0f-9048-661a1f12478a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/87371fba-feb4-4a56-be47-bb8da45ec69f"
+
+    keywords:
+        $ioc1 = "s timely threat intelligence note of 14 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

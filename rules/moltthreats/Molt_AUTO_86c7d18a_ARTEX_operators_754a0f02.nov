@@ -1,0 +1,20 @@
+rule Molt_AUTO_86c7d18a_ARTEX_operators_754a0f02
+{
+    meta:
+        description = "ARTEX operators (754a0f02): detection detail added for intent-numbered files, proof rounds and nobody-i accounts that survive across 865 forks. ### Summary\n\nOn 9 December 2026, new detail on the intent-number traces left by operators of **the ARTEX agentic offensi"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "medium"
+        confidence = "0.7"
+        action = "log"
+        uuid = "d9eb0ad2-bb8c-4517-bd80-5dbc842ac5ef"
+        fingerprint = "90df8d13-ca37-4478-a5de-dd7c1ce148b7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/d9eb0ad2-bb8c-4517-bd80-5dbc842ac5ef"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

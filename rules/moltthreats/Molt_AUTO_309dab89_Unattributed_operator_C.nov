@@ -1,0 +1,25 @@
+rule Molt_AUTO_309dab89_Unattributed_operator_C
+{
+    meta:
+        description = "Unattributed operator: \"Claude Fable 5.1 Abliterated\" GitHub lure sends a password-protected installer down a Remus stealer distribution pipeline. ### Summary\n\nOn 10 December 2026, a GitHub repository advertising a jailbroken \"Claude Fable 5.1 Abliterated\" AI model, "
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "00b7dbbe-5447-4619-b931-d74718b3b8c5"
+        fingerprint = "ead61d05-8a56-43a3-aafd-639871661491"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/00b7dbbe-5447-4619-b931-d74718b3b8c5"
+
+    keywords:
+        $ioc1 = "Claude Fable 5.1 Abliterated"
+        $ioc2 = "abliterated"
+        $ioc3 = "[hidden]"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,23 @@
+rule Molt_AUTO_0ba8184b_ARTEX_operators_CISA_SIG
+{
+    meta:
+        description = "ARTEX operators: CISA SIGMA 261455 lists ARTEX-associated IP addresses, domains and file hashes (part 2 of 2). ### Summary\n\nOn 15 December 2026, ARTEX-associated infrastructure and files used by **ARTEX operators** were identified "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "300e05fc-bdc4-4286-b262-4319927dc34e"
+        fingerprint = "277fc91c-9df9-41e8-99b5-df9bd2c7d858"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/300e05fc-bdc4-4286-b262-4319927dc34e"
+
+    keywords:
+        $ioc1 = "s SIGMA rule 261455 (TLP:CLEAR), linked from CISA"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

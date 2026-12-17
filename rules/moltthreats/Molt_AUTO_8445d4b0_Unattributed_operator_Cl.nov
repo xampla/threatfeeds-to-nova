@@ -1,0 +1,23 @@
+rule Molt_AUTO_8445d4b0_Unattributed_operator_Cl
+{
+    meta:
+        description = "Unattributed operator: Claude Fable lure redirector rotates to a new GitHub release account and adds an uncensored-AI lure. ### Summary\n\nOn 11 December 2026, a rotation of the \"Claude Fable 5.1 Abliterated\" GitHub lure infrastructure, associate"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "8d47d773-9b9d-499a-9ff9-6aba68c099f3"
+        fingerprint = "2438e140-f984-4797-9085-012ccba9cd53"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8d47d773-9b9d-499a-9ff9-6aba68c099f3"
+
+    keywords:
+        $ioc1 = "Claude Fable 5.1 Abliterated"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_a46f2544_Unattributed_operators_A
+{
+    meta:
+        description = "Unattributed operators: AWS MadPot decoys record an autonomous agent's 94-action MCP intrusion and a tool-definition poisoning test. ### Summary\n\nOn 3 December 2026, autonomous-agent intrusion activity against decoy MCP and model servers associated with"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "medium"
+        confidence = "0.7"
+        action = "log"
+        uuid = "b109ab8d-3af3-4c2f-b9d3-d6ddb44a69d6"
+        fingerprint = "d1ef7098-83df-4da5-b89d-8b534c07ea6a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b109ab8d-3af3-4c2f-b9d3-d6ddb44a69d6"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

@@ -1,0 +1,23 @@
+rule Molt_AUTO_3eb52f43_Sacdaiku_operators_AI_as
+{
+    meta:
+        description = "Sacdaiku operators: AI-assisted backdoor variants with HTTPS, Microsoft Graph and blockchain-memo channels target Taiwan. ### Summary\n\nOn 15 December 2026, the **Sacdaiku** backdoor, used in intrusions against multiple organisations in Taiwan"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "93486aa9-7d0a-4b36-b7db-6511b5c1aa04"
+        fingerprint = "90e15f45-d8fb-4595-b9af-0df81f8708c4"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/93486aa9-7d0a-4b36-b7db-6511b5c1aa04"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

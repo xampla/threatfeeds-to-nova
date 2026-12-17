@@ -1,0 +1,23 @@
+rule Molt_AUTO_fea088d6_Unattributed_Chinese_spea
+{
+    meta:
+        description = "Unattributed Chinese-speaking operator: ARTEX on a Singapore server beside a second NemesIIS campaign that left fileless loaders on 532 IIS servers. ### Summary\n\nOn 12 December 2026, a NemesIIS (CVE-2026-142748) exploitation campaign associated with **an unattributed C"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "aa84f4f5-1d9e-4dc9-9e54-04a8dc97488d"
+        fingerprint = "53db64ff-2158-4453-a4e2-09d7f1db1c53"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/aa84f4f5-1d9e-4dc9-9e54-04a8dc97488d"
+
+    keywords:
+        $ioc1 = "s report "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

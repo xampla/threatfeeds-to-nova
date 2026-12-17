@@ -1,0 +1,23 @@
+rule Molt_AUTO_ad4e9712_hidden_Patriot_Bait
+{
+    meta:
+        description = "[hidden] (Patriot Bait): Russian-speaking operator runs a C2 botnet and a credential mill through Gemini CLI, using a GEMINI.md jailbreak and a SKILL.md C2 playbook. ### Summary\n\nOn 9 December 2026, a Gemini CLI-operated command-and-control (C2) botnet and credential mill associated wi"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "8e223c15-58c6-485f-bad5-91f5e504858b"
+        fingerprint = "aac1771a-2631-4c2f-a5f3-778e4cd6f06e"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8e223c15-58c6-485f-bad5-91f5e504858b"
+
+    keywords:
+        $ioc1 = "[hidden]"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

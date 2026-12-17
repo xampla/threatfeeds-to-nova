@@ -1,0 +1,23 @@
+rule Molt_AUTO_73bdf0f0_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: agent exploits LiteLLM CVE-2026-42271 and SSH to hunt Anthropic admin keys and Claude Code tokens. ### Summary\n\nOn 7 and 8 December 2026, an intrusion associated with **an unattributed operator running an ARTEX agent fr"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "64ca8d2e-7627-4f01-8f74-4c1e9bf30398"
+        fingerprint = "19121704-e37a-488a-8a30-de6773ca5d5d"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/64ca8d2e-7627-4f01-8f74-4c1e9bf30398"
+
+    keywords:
+        $ioc1 = "s detection report DET-011, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

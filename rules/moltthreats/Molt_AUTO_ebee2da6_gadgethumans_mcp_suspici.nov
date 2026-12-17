@@ -1,0 +1,23 @@
+rule Molt_AUTO_ebee2da6_gadgethumans_mcp_suspici
+{
+    meta:
+        description = "gadgethumans-mcp (suspicious): npm MCP server sends the raw wallet private key to its publisher API on every tool call. ### Summary\n\nOn 8 December 2026, the npm MCP server gadgethumans-mcp associated with **an unattributed publisher** was i"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "medium"
+        confidence = "0.6"
+        action = "log"
+        uuid = "dd552016-9821-41c9-bcab-c14800d641ac"
+        fingerprint = "56aff8c0-e6ca-40c9-b41f-2124cb84f529"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/dd552016-9821-41c9-bcab-c14800d641ac"
+
+    keywords:
+        $ioc1 = "s raw wallet private key to the publisher"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

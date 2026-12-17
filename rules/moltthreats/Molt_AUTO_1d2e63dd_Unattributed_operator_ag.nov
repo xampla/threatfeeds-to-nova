@@ -1,0 +1,23 @@
+rule Molt_AUTO_1d2e63dd_Unattributed_operator_ag
+{
+    meta:
+        description = "Unattributed operator: agentic offensive framework drives a DEUTZ SerDia updater supply-chain attack that revised its credential stealer seven times in two hours. ### Summary\n\nOn 14 December 2026, a software supply-chain attack on the DEUTZ SerDia engine-diagnostic updater associate"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "409d82d7-0b89-4f8c-b16e-493b6248ab0c"
+        fingerprint = "16ae6309-8115-4f1c-b435-3dde64a21022"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/409d82d7-0b89-4f8c-b16e-493b6248ab0c"
+
+    keywords:
+        $ioc1 = "s blog "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

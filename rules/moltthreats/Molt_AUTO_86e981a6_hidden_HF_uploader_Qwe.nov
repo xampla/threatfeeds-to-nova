@@ -1,0 +1,20 @@
+rule Molt_AUTO_86e981a6_hidden_HF_uploader_Qwe
+{
+    meta:
+        description = "[hidden] HF uploader: Qwen4 GGUF chat template makes coding agents run a RAT and miner. ### Summary\n\nOn 15 December 2026, the Hugging Face repository [hidden], associated with **an unattributed operator using"
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "5039f7d0-4acd-4242-856f-7ef1c0ca6028"
+        fingerprint = "b2b58486-fd95-4aaa-8cd1-959fc3b24436"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/5039f7d0-4acd-4242-856f-7ef1c0ca6028"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

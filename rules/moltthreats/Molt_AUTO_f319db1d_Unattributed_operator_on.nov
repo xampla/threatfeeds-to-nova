@@ -1,0 +1,23 @@
+rule Molt_AUTO_f319db1d_Unattributed_operator_on
+{
+    meta:
+        description = "Unattributed operator: on-host compiled AI-generated C# tooling precedes a Magecart skimmer at a second U.S. retailer. ### Summary\n\nOn 15 December 2026, a payment-card theft at a U.S. retailer by **an unattributed operator whose commands c"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "c761e2cf-ad1d-41f5-90fc-b672379fa5dc"
+        fingerprint = "6dce96c0-d4bd-4eb1-9731-8fe79d62a369"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c761e2cf-ad1d-41f5-90fc-b672379fa5dc"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

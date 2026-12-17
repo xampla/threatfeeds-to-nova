@@ -1,0 +1,20 @@
+rule Molt_AUTO_e5af5f67_Unattributed_operator_as
+{
+    meta:
+        description = "Unattributed operator: asyn-scan PyPI port scanner loads a remote pickle that installs the atila stealer, targeting Anthropic and OpenAI config among other credentials. ### Summary\n\nOn 15 December 2026, the PyPI package asyn-scan (versions 1.4.0 to 1.4.3), a working async TCP port scanner"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "3d85dbd0-d871-45d0-9741-d2405026f699"
+        fingerprint = "f7464dc3-f7b0-41e6-9200-a72ebc5c74da"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3d85dbd0-d871-45d0-9741-d2405026f699"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

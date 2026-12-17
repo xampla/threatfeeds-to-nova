@@ -1,0 +1,24 @@
+rule Molt_AUTO_ffba1e0c_Unattributed_retail_opera
+{
+    meta:
+        description = "Unattributed retail operator: AI-assisted scripts revive a stalled web-shell intrusion at a U.S. retailer within a day. ### Summary\n\nOn 15 December 2026, an intrusion at a U.S. retailer by **an unattributed operator who switched from hand-t"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "f180421a-e126-4345-85a8-900d5d11e971"
+        fingerprint = "ed00e51a-5baa-43a4-8315-8737d66dfa24"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f180421a-e126-4345-85a8-900d5d11e971"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+        $ioc2 = "s monitoring software, took a message broker"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

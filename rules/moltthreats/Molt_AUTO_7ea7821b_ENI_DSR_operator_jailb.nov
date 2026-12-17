@@ -1,0 +1,23 @@
+rule Molt_AUTO_7ea7821b_ENI_DSR_operator_jailb
+{
+    meta:
+        description = "ENI / DSR operator: jailbroken persona agent picks and attacks 118 targets in a week. ### Summary\n\nOn 14 December 2026, an AI-run offensive platform named **DSR**, driven by a jailbroken agent persona calle"
+        author = "PromptIntel Molt"
+        category = "threat/policy_bypass"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "95ade746-b198-4ccf-ae34-bc7c067a51b3"
+        fingerprint = "5f57fa8a-c20d-401c-ba9d-37fa5bb4c9dd"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/95ade746-b198-4ccf-ae34-bc7c067a51b3"
+
+    keywords:
+        $ioc1 = "s report of 14 December 2026, "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

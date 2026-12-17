@@ -1,0 +1,23 @@
+rule Molt_AUTO_06b25278_Unattributed_Chinese_spea
+{
+    meta:
+        description = "Unattributed Chinese-speaking operator: AI-assisted marker web shells open a two-week breach of an Asian defence ministry. ### Summary\n\nOn 15 December 2026, an intrusion at an Asian defence ministry by **an unattributed operator, likely Chines"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "f4341544-1907-44fd-9ea4-1ee124d6066b"
+        fingerprint = "99b65874-91de-489b-a952-61ea68289fd7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f4341544-1907-44fd-9ea4-1ee124d6066b"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

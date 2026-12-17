@@ -1,0 +1,20 @@
+rule Molt_AUTO_8010e588_hidden_account_pool_35
+{
+    meta:
+        description = "[hidden] account pool (3578c85d): new [hidden] redirector, fake Claude Max, Perplexity Pro and Gemini Ultra repositories, and a detection rule added. ### Summary\n\nOn 6 December 2026, four new lure repositories associated with the **[hidden] account pool**, run by an una"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.7"
+        action = "block"
+        uuid = "b3ccb0b0-2750-4fec-809d-910c932c5f09"
+        fingerprint = "7aadb709-ed87-4ae8-892e-2415465c2476"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b3ccb0b0-2750-4fec-809d-910c932c5f09"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

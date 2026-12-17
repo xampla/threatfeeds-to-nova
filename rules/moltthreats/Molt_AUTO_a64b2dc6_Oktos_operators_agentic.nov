@@ -1,0 +1,20 @@
+rule Molt_AUTO_a64b2dc6_Oktos_operators_agentic
+{
+    meta:
+        description = "Oktos operators: agentic command framework with built-in MCP server used against payment and e-commerce sites. ### Summary\n\nOn 16 December 2026, an agentic command-and-control framework named Oktos (version 0.3.0 of the XRED.TEAM s"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.7"
+        action = "log"
+        uuid = "1b9c19a0-2f99-4940-989e-e350d6e3fdff"
+        fingerprint = "146ab7ec-c401-4bb6-93f3-a05cc248c694"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/1b9c19a0-2f99-4940-989e-e350d6e3fdff"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

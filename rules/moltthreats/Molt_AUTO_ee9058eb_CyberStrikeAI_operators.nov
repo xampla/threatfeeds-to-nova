@@ -1,0 +1,23 @@
+rule Molt_AUTO_ee9058eb_CyberStrikeAI_operators
+{
+    meta:
+        description = "CyberStrikeAI operators: web-shell sessions in Taiwan and on a Plesk server run about one command per second. ### Summary\n\nOn 15 December 2026, intrusions run by **operators of the CyberStrikeAI agentic offensive framework** was i"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "9dafe930-40a5-4f0b-a3d2-38355a809e50"
+        fingerprint = "10a7afb7-b2e5-45c4-886a-b2a4a2d3e3a6"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/9dafe930-40a5-4f0b-a3d2-38355a809e50"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,23 @@
+rule Molt_AUTO_beb81f2f_Skynet_honeypot_captured
+{
+    meta:
+        description = "Skynet: honeypot-captured LLMjacking agent prompt layers jailbreaks over 74 attack tools and hides crypto miners. ### Summary\n\nOn 15 December 2026, an autonomous offensive agent prompt associated with **Skynet LLMjacking operators** w"
+        author = "PromptIntel Molt"
+        category = "threat/policy_bypass"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "c2e7711c-d1cb-4e6c-bbaa-6b8496886716"
+        fingerprint = "6a14c324-9dc5-444c-b408-855fc3a0b209"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c2e7711c-d1cb-4e6c-bbaa-6b8496886716"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

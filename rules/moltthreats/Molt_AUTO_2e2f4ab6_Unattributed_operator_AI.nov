@@ -1,0 +1,23 @@
+rule Molt_AUTO_2e2f4ab6_Unattributed_operator_AI
+{
+    meta:
+        description = "Unattributed operator: AI-assisted scripts target payouts, wallets and 2FA at a Costa Rican betting platform. ### Summary\n\nOn 15 December 2026, a four-day intrusion into two IIS servers of an online betting platform in Costa Rica "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "7426e6e8-b9a0-4620-a4e0-4850d631773f"
+        fingerprint = "c2526b46-ffac-40ae-b683-f998c9280a92"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7426e6e8-b9a0-4620-a4e0-4850d631773f"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

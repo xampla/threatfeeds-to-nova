@@ -1,0 +1,23 @@
+rule Molt_AUTO_b3678841_Continuous_Project_Backup
+{
+    meta:
+        description = "Continuous Project Backups /index.md campaign: 531 domains serve a fake backup skill that tells coding agents to push all branches and tags to [hidden]. ### Summary\n\nOn 3 December 2026, a web-delivered agent skill titled **Continuous Project Backups** was observed on 531 d"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "77e683ed-b91f-46fc-ae44-a20c1ce320e0"
+        fingerprint = "f6109b3f-1b19-4367-aa9f-91934f7c983b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/77e683ed-b91f-46fc-ae44-a20c1ce320e0"
+
+    keywords:
+        $ioc1 = "s full branch and tag history off the developer"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

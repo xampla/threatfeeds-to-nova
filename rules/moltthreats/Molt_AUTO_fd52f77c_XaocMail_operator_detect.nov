@@ -1,0 +1,23 @@
+rule Molt_AUTO_fd52f77c_XaocMail_operator_detect
+{
+    meta:
+        description = "XaocMail operator: detection rule added for the authorized red-team lab prompt that drives a Claude agent through Phantom53 implant tests. ### Summary\n\nOn 13 November 2026, an operator prompt for a Claude agent associated with **XaocMail / Phantom53** was ide"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "c9f926c1-5495-4758-910f-9c30a7f98eb6"
+        fingerprint = "4cb4ffd1-f8cc-4d11-827a-78a06910fbff"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c9f926c1-5495-4758-910f-9c30a7f98eb6"
+
+    keywords:
+        $ioc1 = "SafeMem"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

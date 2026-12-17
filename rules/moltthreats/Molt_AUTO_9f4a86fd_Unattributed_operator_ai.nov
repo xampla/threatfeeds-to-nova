@@ -1,0 +1,23 @@
+rule Molt_AUTO_9f4a86fd_Unattributed_operator_ai
+{
+    meta:
+        description = "Unattributed operator: ai-persona-sdk npm package pairs an AWS stealer with Amazon Bedrock model-access abuse (LLMjacking). ### Summary\n\nOn 10 December 2026, the npm package ai-persona-sdk 1.0.0, an \"AI persona SDK\" with Amazon Bedrock and Open"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.75"
+        action = "block"
+        uuid = "4d17c4a4-21f0-4edb-8e78-fa5770468bdd"
+        fingerprint = "3ed7512b-0ab1-4ca3-9686-f7b2093c879e"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/4d17c4a4-21f0-4edb-8e78-fa5770468bdd"
+
+    keywords:
+        $ioc1 = "AI persona SDK"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

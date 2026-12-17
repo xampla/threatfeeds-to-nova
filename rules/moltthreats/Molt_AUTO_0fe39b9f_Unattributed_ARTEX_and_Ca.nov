@@ -1,0 +1,20 @@
+rule Molt_AUTO_0fe39b9f_Unattributed_ARTEX_and_Ca
+{
+    meta:
+        description = "Unattributed ARTEX and Cairn operator on AS153947: agents hunt AI provider keys, exposed AI agents and hosting panels from [hidden]. ### Summary\n\nOn 2 to 7 December 2026, attack activity associated with **an unattributed operator running ARTEX and Cairn"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "b92f6ac6-8934-486f-b7b3-07a86b3d684f"
+        fingerprint = "fa499ec8-c420-41df-8773-e75833ac8462"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b92f6ac6-8934-486f-b7b3-07a86b3d684f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

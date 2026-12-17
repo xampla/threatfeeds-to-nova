@@ -1,0 +1,23 @@
+rule Molt_AUTO_a8f030cc_Unattributed_operator_AI
+{
+    meta:
+        description = "Unattributed operator: AI-written scripts prepare WallStreet ransomware at a U.S. web services provider. ### Summary\n\nOn 15 December 2026, a WallStreet ransomware intrusion at a U.S. web services provider by **an unattributed"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "3dfe4c0d-8ebf-450b-8bf9-6b22fe3153f0"
+        fingerprint = "9d950c4e-a0af-46a8-8b44-fa7a4f2ad471"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3dfe4c0d-8ebf-450b-8bf9-6b22fe3153f0"
+
+    keywords:
+        $ioc1 = "s whitepaper "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

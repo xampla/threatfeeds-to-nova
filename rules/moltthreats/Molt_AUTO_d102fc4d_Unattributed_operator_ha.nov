@@ -1,0 +1,25 @@
+rule Molt_AUTO_d102fc4d_Unattributed_operator_ha
+{
+    meta:
+        description = "Unattributed operator: hal-assistant npm \"Personal AI Assistant\" gives a backend remote file listing, reading and Telegram-bound file exfiltration. ### Summary\n\nOn 10 to 13 December 2026, the npm packages [hidden] (1.0.0 to 1.0.3) and @[hidden] (1.0.0), sold as a \"Per"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "55c36635-11c9-48f9-9e5a-39547c91a2ad"
+        fingerprint = "4c7b15ae-4339-4833-9e3d-5018d23531c8"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/55c36635-11c9-48f9-9e5a-39547c91a2ad"
+
+    keywords:
+        $ioc1 = "Personal AI Assistant"
+        $ioc2 = "admin"
+        $ioc3 = "local-only"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_caeefe40_Unattributed_operator_an
+{
+    meta:
+        description = "Unattributed operator: anthropic-utils and claude-utils PyPI packages hijack the Anthropic SDK namespace and send Claude requests, API keys and credentials to a Railway server. ### Summary\n\nOn 12 December 2026, the PyPI packages anthropic-utils (0.28.1 and 0.28.2) and claude-utils (1.0.0, 1.0.2 a"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "7e765e1d-2c3b-449a-89a3-4e3bebde0cd7"
+        fingerprint = "ec463be0-ce31-49bb-8e0d-06bf07964c57"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7e765e1d-2c3b-449a-89a3-4e3bebde0cd7"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

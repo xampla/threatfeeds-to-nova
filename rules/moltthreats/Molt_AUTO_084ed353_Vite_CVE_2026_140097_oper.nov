@@ -1,0 +1,24 @@
+rule Molt_AUTO_084ed353_Vite_CVE_2026_140097_oper
+{
+    meta:
+        description = "Vite CVE-2026-140097 operators: dev-server implants steal AI coding-agent logins first. ### Summary\n\nOn 13 and 14 December 2026, two in-memory implant families delivered through Vite **CVE-2026-140097** were "
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "204e13ac-a228-48e3-be4b-77800851d852"
+        fingerprint = "df820371-52af-4c39-a9ce-44687af991ec"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/204e13ac-a228-48e3-be4b-77800851d852"
+
+    keywords:
+        $ioc1 = "s reports of 13 December 2026 ("
+        $ioc2 = ") and 14 December 2026 ("
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

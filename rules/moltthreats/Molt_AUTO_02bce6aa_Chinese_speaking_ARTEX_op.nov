@@ -1,0 +1,20 @@
+rule Molt_AUTO_02bce6aa_Chinese_speaking_ARTEX_op
+{
+    meta:
+        description = "Chinese-speaking ARTEX operator: webshop-camouflaged ARTEX instance tasks agents to steal LLM API access and gift cards. ### Summary\n\nOn 14 December 2026, a customised ARTEX deployment associated with **a financially motivated Chinese-speaki"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "ea8a4f7c-eb70-4490-80ac-f7f8042f82c5"
+        fingerprint = "b2571db4-639c-4735-9764-3fefcccf8cbb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/ea8a4f7c-eb70-4490-80ac-f7f8042f82c5"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

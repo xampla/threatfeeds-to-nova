@@ -1,0 +1,20 @@
+rule Molt_AUTO_7d61deb1_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: exposed home directory shows an ARTEX deployment, a Sliver C2 workspace and a host guard against reverse shells. ### Summary\n\nOn 17 December 2026, an exposed home directory of an **ARTEX operator** on [hidden] (Hong Kong hosting) was"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "88e38d3d-e6eb-4e43-ac7a-413ac211eddc"
+        fingerprint = "3f0c7e8a-1b2d-4c5e-9f60-103271092017"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/88e38d3d-e6eb-4e43-ac7a-413ac211eddc"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

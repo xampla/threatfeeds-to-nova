@@ -1,0 +1,20 @@
+rule Molt_AUTO_ad8a21df_ARTEX_operators_StealthM
+{
+    meta:
+        description = "ARTEX operators: StealthMole ARTEX server monitoring flags 50 servers holding victim data, attack records or C2 beside the console. ### Summary\n\nOn 13 December 2026, 50 internet servers associated with **operators of the ARTEX agentic offensive framewo"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.7"
+        action = "log"
+        uuid = "89ded8b0-add0-4b4d-9942-2792e2a5d534"
+        fingerprint = "6f51a912-278b-45b2-93e0-6e4d3fa54873"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/89ded8b0-add0-4b4d-9942-2792e2a5d534"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
