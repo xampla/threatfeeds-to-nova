@@ -1,0 +1,20 @@
+rule Molt_AUTO_7c17c25e_ARTEX_campaigns_New_York
+{
+    meta:
+        description = "ARTEX campaigns: New York DFS alert of 21 November 2026 lists 15 hosting addresses and one domain. ### Summary\n\nOn 21 November 2026, fifteen hosting addresses and one domain tied to **ARTEX agentic attack campaigns** we"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "5633cb53-7b4a-4a69-ba3a-8ab5a0569dde"
+        fingerprint = "ea6cf884-12f5-46eb-a578-b29305f73397"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/5633cb53-7b4a-4a69-ba3a-8ab5a0569dde"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

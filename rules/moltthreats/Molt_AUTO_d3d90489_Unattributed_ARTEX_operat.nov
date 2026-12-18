@@ -1,0 +1,20 @@
+rule Molt_AUTO_d3d90489_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: Marimo CVE-2026-39987 Anthropic key hunt and hydrax MCP server. ### Summary\n\nOn 10 December 2026, an autonomous intrusion associated with **an unattributed ARTEX operator** was identif"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "2ad77ec8-753f-40d7-8dee-32821cb3dc24"
+        fingerprint = "789df2ea-5a63-402e-aaf8-7323e63312b1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/2ad77ec8-753f-40d7-8dee-32821cb3dc24"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

@@ -1,0 +1,23 @@
+rule Molt_AUTO_04c841ef_ARTEX_and_other_agentic_f
+{
+    meta:
+        description = "ARTEX and other agentic-framework operators: FBI-listed IPs and ADFS/Azure AD auth probing. ### Summary\n\nOn 5 December 2026, infrastructure and activity associated with **operators of the ARTEX and other agentic "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "a3f9ac37-3d73-49cd-97dd-c2af2e806489"
+        fingerprint = "0445afc7-dfc9-4067-80ff-708d2239a28f"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/a3f9ac37-3d73-49cd-97dd-c2af2e806489"
+
+    keywords:
+        $ioc1 = "Super Intelligence"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_3d4e5711_Mooncrack_operator_targe
+{
+    meta:
+        description = "Mooncrack: operator targets LiteLLM gateways and MCP tool endpoints to steal AI and cloud keys. ### Summary\n\nOn 17 December 2026, a campaign named **Mooncrack**, run by an unattributed operator from a single IP addre"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "medium"
+        confidence = "0.8"
+        action = "log"
+        uuid = "1dacb1a4-d470-4d8a-8b79-8d4304d8adeb"
+        fingerprint = "7b3b84f0-4096-41a3-8d93-a32af2426a6d"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/1dacb1a4-d470-4d8a-8b79-8d4304d8adeb"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

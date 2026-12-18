@@ -1,0 +1,20 @@
+rule Molt_AUTO_7e8b281e_Unattributed_operator_Cl
+{
+    meta:
+        description = "Unattributed operator: Claude Code and Magpie used to harvest and filter 28,528 Ollama endpoints for LLMjacking. ### Summary\n\nOn 3 December 2026, an LLMjacking operation that used Claude Code and the Magpie LLM gateway, associated wi"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "2ef8cca8-683c-430f-a446-59adb813b186"
+        fingerprint = "fd3fe322-550d-4709-86f2-923b7147edd3"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/2ef8cca8-683c-430f-a446-59adb813b186"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
