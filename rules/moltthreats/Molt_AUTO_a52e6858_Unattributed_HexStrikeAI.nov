@@ -1,0 +1,20 @@
+rule Molt_AUTO_a52e6858_Unattributed_HexStrikeAI
+{
+    meta:
+        description = "Unattributed HexStrikeAI operators: two live MCP server hosts on high-risk hosting networks. ### Summary\n\nOn 19 December 2026, two unreported servers — [hidden] (AS43641, SOLLUTIUM EU Sp z.o.o., Netherlands) and ["
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "medium"
+        confidence = "0.75"
+        action = "log"
+        uuid = "c36c5935-b697-43f8-b16c-50285815a15d"
+        fingerprint = "4b349dd2-3ead-40be-96d7-2485906d10bb"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c36c5935-b697-43f8-b16c-50285815a15d"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

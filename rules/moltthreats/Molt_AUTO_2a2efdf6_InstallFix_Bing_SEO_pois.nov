@@ -1,0 +1,20 @@
+rule Molt_AUTO_2a2efdf6_InstallFix_Bing_SEO_pois
+{
+    meta:
+        description = "InstallFix: Bing SEO poisoning serves fake AI coding-agent install pages delivering infostealer and browser-extension backdoor. ### Summary\n\nOn 18 December 2026, fake installation pages for AI coding agents and developer tools associated with **Ins"
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "b7e89a15-810c-4877-9f0a-de31ca521eb4"
+        fingerprint = "945f01fe-019e-4e86-8afa-709676a1175b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b7e89a15-810c-4877-9f0a-de31ca521eb4"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

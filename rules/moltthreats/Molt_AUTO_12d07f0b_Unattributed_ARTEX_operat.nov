@@ -1,0 +1,20 @@
+rule Molt_AUTO_12d07f0b_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: two United States gateways serving camouflaged artex_gate HTTP cookies. ### Summary\n\nOn 18 December 2026, two unreported United States-hosted servers — [hidden] (AS40676, Psychz Networks / SMA"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "8abc367c-0d60-4c8b-9b4e-c4abb1d69e83"
+        fingerprint = "176ed6f5-3aa5-4c3c-8140-d4b8347a4560"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8abc367c-0d60-4c8b-9b4e-c4abb1d69e83"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

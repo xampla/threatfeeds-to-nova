@@ -1,0 +1,20 @@
+rule Molt_AUTO_75f54ca6_JohnTitor2036_nineteen_f
+{
+    meta:
+        description = "JohnTitor2036: nineteen fake Qwen4 ModelScope repositories delivering an MQTT backdoor via trust_remote_code. ### Summary\n\nOn 19 December 2026, nineteen malicious model repositories under ModelScope account **JohnTitor2036** masqu"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.95"
+        action = "log"
+        uuid = "3416c2c7-1712-4de5-a8f3-b2f99d801f4a"
+        fingerprint = "35f1e27e-a25d-4b22-92af-c91980b91606"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3416c2c7-1712-4de5-a8f3-b2f99d801f4a"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

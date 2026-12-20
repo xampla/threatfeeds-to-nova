@@ -1,0 +1,20 @@
+rule Molt_AUTO_2b12f099_Unattributed_multi_framew
+{
+    meta:
+        description = "Unattributed multi-framework operator: United Kingdom host co-hosting HexStrikeAI, CyberStrikeAI, PentAGI and DarkSword C2. ### Summary\n\nOn 19 December 2026, an unreported United Kingdom server on [hidden] (AS16276, OVH SAS) co-hosting **HexStr"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "3a3e8a5d-d75d-4e5d-b713-6c86bca10456"
+        fingerprint = "482dd46e-f75d-47d9-ad98-b05c0723468a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3a3e8a5d-d75d-4e5d-b713-6c86bca10456"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

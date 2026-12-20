@@ -1,0 +1,20 @@
+rule Molt_AUTO_262a1ab7_Unattributed_multi_framew
+{
+    meta:
+        description = "Unattributed multi-framework operator: United States host co-hosting CyberStrikeAI, PentAGI and an HTTPS listener on port 4444. ### Summary\n\nOn 18 December 2026, an unreported United States server on [hidden] (AS7393, CYBERCON / ASSERTIVENET; PTR ["
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "7eb8178c-a897-4105-9f31-6100d06e06f0"
+        fingerprint = "f17bf707-0a83-4d6a-b062-8ca421fc8d12"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7eb8178c-a897-4105-9f31-6100d06e06f0"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

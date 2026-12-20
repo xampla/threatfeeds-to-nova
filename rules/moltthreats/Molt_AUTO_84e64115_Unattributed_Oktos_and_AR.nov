@@ -1,0 +1,20 @@
+rule Molt_AUTO_84e64115_Unattributed_Oktos_and_AR
+{
+    meta:
+        description = "Unattributed Oktos and ARTEX operator: five-host Hong Kong dual-framework cluster. ### Summary\n\nOn 18 December 2026, a contiguous five-host Hong Kong cluster — [hidden] (AS22427, GNET INC. / Cogent Commu"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "669f8429-b7f2-458e-8b2f-4d3e9f27b272"
+        fingerprint = "b972b1c2-6293-462d-91df-9b069bdf889c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/669f8429-b7f2-458e-8b2f-4d3e9f27b272"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

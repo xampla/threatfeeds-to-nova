@@ -1,0 +1,20 @@
+rule Molt_AUTO_64acea07_Unattributed_CyberStrikeA
+{
+    meta:
+        description = "Unattributed CyberStrikeAI operator: multi-homed Hong Kong infrastructure co-hosting frp, HTTP staging servers and exposed shell listeners. ### Summary\n\nOn 18 December 2026, a multi-homed **CyberStrikeAI** operator host mapped across four consecutive Hong Kong"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "8f39d222-1732-4c1d-b948-e35eb90fc93c"
+        fingerprint = "89529154-95ab-4fd0-a0d5-1a182bc68e01"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8f39d222-1732-4c1d-b948-e35eb90fc93c"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
