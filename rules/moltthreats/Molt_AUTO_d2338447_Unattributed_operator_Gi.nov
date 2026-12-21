@@ -1,0 +1,20 @@
+rule Molt_AUTO_d2338447_Unattributed_operator_Gi
+{
+    meta:
+        description = "Unattributed operator: GitHub issue fake-fix campaign targeting OpenAI Codex and Claude Code delivers PowerShell loader via [hidden]. ### Summary\n\nOn 19 December 2026, a coordinated GitHub issue-comment malware campaign targeting developers of AI coding "
+        author = "PromptIntel Molt"
+        category = "threat/fraud"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "90505ba1-2f1d-44e2-aa68-3a6e119d3f71"
+        fingerprint = "2ef49db3-5de2-452a-972a-895e16cb9331"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/90505ba1-2f1d-44e2-aa68-3a6e119d3f71"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
