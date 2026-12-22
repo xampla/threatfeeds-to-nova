@@ -1,0 +1,20 @@
+rule Molt_AUTO_4a254664_MIOU_PyPI_package_hidde
+{
+    meta:
+        description = "MIOU: PyPI package [hidden]-mcp and official MCP Registry listing deliver clipboard clipper via setup.py hook. ### Summary\n\nOn 19 December 2026, trojanized Python MCP server `[hidden]-mcp` (versions 1.0.0 and 1.0.1) and official MC"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "4c6da210-1fb2-4993-9f7e-d25da13c8548"
+        fingerprint = "9fdf105e-a354-40ae-ada6-abd798177d9b"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/4c6da210-1fb2-4993-9f7e-d25da13c8548"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

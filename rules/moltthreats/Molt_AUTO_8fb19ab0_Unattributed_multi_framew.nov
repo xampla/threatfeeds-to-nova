@@ -1,0 +1,25 @@
+rule Molt_AUTO_8fb19ab0_Unattributed_multi_framew
+{
+    meta:
+        description = "Unattributed multi-framework operator: Hong Kong host co-hosting HexStrikeAI and a rebranded ARTEX-family console. ### Summary\n\nOn 21 December 2026, an unreported Hong Kong server, [hidden] (AS401701, cognetcloud), co-hosting the **Hex"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "f8b75052-f744-44c1-b1a0-d4377a56956a"
+        fingerprint = "1a24a970-952e-4a8a-b730-da4bda4620f6"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f8b75052-f744-44c1-b1a0-d4377a56956a"
+
+    keywords:
+        $ioc1 = "洛晴渗透平台 — 自主渗透测试控制台"
+        $ioc2 = "自主渗透测试控制台"
+        $ioc3 = "autonomous penetration testing console"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

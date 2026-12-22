@@ -1,0 +1,20 @@
+rule Molt_AUTO_814767fb_hidden_5_050_malicious
+{
+    meta:
+        description = "[hidden]: 5,050 malicious AI coding-agent skills flood skills.sh with infostealer. ### Summary\n\nOn 21 December 2026, the **[hidden]** malicious skill campaign targeting the skills[.]sh AI coding-agent di"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "a5181b4a-2449-4ff7-92d6-53ca426231ac"
+        fingerprint = "efcbb3be-0a47-4fe8-8306-314dccdfcf74"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/a5181b4a-2449-4ff7-92d6-53ca426231ac"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

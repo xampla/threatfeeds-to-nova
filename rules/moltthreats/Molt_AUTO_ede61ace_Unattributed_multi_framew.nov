@@ -1,0 +1,20 @@
+rule Molt_AUTO_ede61ace_Unattributed_multi_framew
+{
+    meta:
+        description = "Unattributed multi-framework operator: three Hong Kong hosts sharing an SSH host key and co-hosting ARTEX, RedAmon and HexStrikeAI. ### Summary\n\nOn 21 December 2026, three unreported Hong Kong servers, [hidden] (AS152194, CTG Server Limited), each co-h"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "a4b97944-fad0-488c-aa53-fe2a0a64936f"
+        fingerprint = "0f533845-85e3-4514-89d1-ae316d8cf8b9"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/a4b97944-fad0-488c-aa53-fe2a0a64936f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

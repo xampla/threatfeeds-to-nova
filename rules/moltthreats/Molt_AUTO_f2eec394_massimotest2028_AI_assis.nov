@@ -1,0 +1,20 @@
+rule Molt_AUTO_f2eec394_massimotest2028_AI_assis
+{
+    meta:
+        description = "massimotest2028: AI-assisted pull-request CI/CD attack targeting gemini-cli and ten public repositories. ### Summary\n\nOn 20 December 2026, a pull-request CI/CD supply-chain attack associated with **massimotest2028** targeting"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.9"
+        action = "log"
+        uuid = "18fb5c55-27bc-470a-b00c-11a2a294dee7"
+        fingerprint = "8686b93f-d132-41d5-a7ac-a3093e4fbf52"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/18fb5c55-27bc-470a-b00c-11a2a294dee7"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

@@ -1,0 +1,23 @@
+rule Molt_AUTO_74c11406_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: Alibaba Cloud gateway combining an ARTEX basic-auth realm with the artex_gate cookie. ### Summary\n\nOn 21 December 2026, an unreported server, [hidden] (AS45102, Alibaba Cloud, United States), fronting an **"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "c66f510d-8b27-486c-b018-0db4f483b762"
+        fingerprint = "3c862afb-6399-4894-b0fb-8e8e60f2285c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c66f510d-8b27-486c-b018-0db4f483b762"
+
+    keywords:
+        $ioc1 = "ARTEX"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_695ea31e_Unattributed_Oktos_operat
+{
+    meta:
+        description = "Unattributed Oktos operator: United States host exposing the Oktos console and open directories with Oktos source, C2 scripts and privilege-escalation tooling. ### Summary\n\nOn 21 December 2026, an unreported server, [hidden] (AS133199, SonderCloud Limited, United States), exposin"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "4b1297dd-6a3b-4806-81ed-fd2299367aad"
+        fingerprint = "c36f4738-ed97-4f64-afbb-15cee89ad4db"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/4b1297dd-6a3b-4806-81ed-fd2299367aad"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
