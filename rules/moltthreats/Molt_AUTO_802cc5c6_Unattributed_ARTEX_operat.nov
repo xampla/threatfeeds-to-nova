@@ -1,0 +1,23 @@
+rule Molt_AUTO_802cc5c6_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: Qwins-hosted server co-hosting an ARTEX console, an open directory with ARTEX data, keys and CRM dump scripts, and a lead-collection API. ### Summary\n\nOn 23 December 2026, an unreported server, [hidden] (AS218731, hosted by Qwins, Netherlands address space),"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "f868cc80-d544-4999-8c89-0417d62e055d"
+        fingerprint = "62b000d5-8704-4f19-80e1-530032ad7d07"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f868cc80-d544-4999-8c89-0417d62e055d"
+
+    keywords:
+        $ioc1 = "Bot Panel"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

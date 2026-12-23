@@ -1,0 +1,20 @@
+rule Molt_AUTO_b0eda967_Unattributed_ARTEX_operat
+{
+    meta:
+        description = "Unattributed ARTEX operator: DigitalOcean host co-hosting an ARTEX console, Cobalt Strike beacon listeners and open directories with beacons, a patched team server and an operator getshell skill. ### Summary\n\nOn 23 December 2026, an unreported server, [hidden] (AS14061, DigitalOcean, Singapore), running an ARTEX au"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "759e4668-9163-4f01-a6f0-fb786aea3317"
+        fingerprint = "ef5f6aa9-e83f-4d90-ab28-01759d2538a0"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/759e4668-9163-4f01-a6f0-fb786aea3317"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

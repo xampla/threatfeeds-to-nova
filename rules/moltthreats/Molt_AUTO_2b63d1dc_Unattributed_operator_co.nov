@@ -1,0 +1,20 @@
+rule Molt_AUTO_2b63d1dc_Unattributed_operator_co
+{
+    meta:
+        description = "Unattributed operator: compromised pymilvus 3.0.6 PyPI release ships AI-tool credential stealer. ### Summary\n\nOn 22 December 2026, compromised releases of the official Milvus Python SDK (`pymilvus` 3.0.6 on PyPI and 3"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "726e34f6-d6c0-4e92-9512-3fae7d168bfe"
+        fingerprint = "00b1e6bd-0156-48e3-8890-1794104843ff"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/726e34f6-d6c0-4e92-9512-3fae7d168bfe"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

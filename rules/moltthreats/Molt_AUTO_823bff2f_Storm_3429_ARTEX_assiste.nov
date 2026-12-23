@@ -1,0 +1,20 @@
+rule Molt_AUTO_823bff2f_Storm_3429_ARTEX_assiste
+{
+    meta:
+        description = "Storm-3429: ARTEX-assisted attack forces Ivanti ITSM cloud shutdown and customer credential compromise. ### Summary\n\nOn 21 December 2026, an automated, ARTEX-assisted intrusion campaign tracked by Microsoft Threat Intelligen"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "critical"
+        confidence = "0.9"
+        action = "log"
+        uuid = "caefb587-d53e-4d4e-b267-c50a9c2202b4"
+        fingerprint = "7f82b571-5d86-47ad-a3e4-b8a93014ac1c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/caefb587-d53e-4d4e-b267-c50a9c2202b4"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_68462db9_Unattributed_multi_framew
+{
+    meta:
+        description = "Unattributed multi-framework operator: Shinjiru host co-hosting ARTEX, RedAmon and Strix with an exposed RedAmon agent API. ### Summary\n\nOn 23 December 2026, an unreported server, [hidden] (AS45839, Shinjiru Technology, Malaysia), co-hosting an"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "fa8fca0a-89e8-449c-a3a1-baecd3e27124"
+        fingerprint = "3935578f-9bc6-48b1-886c-5d9f2329cf71"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/fa8fca0a-89e8-449c-a3a1-baecd3e27124"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

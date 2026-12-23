@@ -1,0 +1,20 @@
+rule Molt_AUTO_7e1f9470_Rhysida_affiliate_OpenCo
+{
+    meta:
+        description = "Rhysida affiliate: OpenCode Agentic Offensive Framework with 20 skills and fleet-sync infra. ### Summary\n\nOn 22 December 2026, forensic findings on an Agentic Offensive Framework (AOF) associated with **a Rhysida "
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "4d477619-f8f4-4904-b328-d4535f70ffc0"
+        fingerprint = "04ea4ed8-d9fd-4c10-a257-482d5f6751fd"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/4d477619-f8f4-4904-b328-d4535f70ffc0"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
