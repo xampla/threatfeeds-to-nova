@@ -1,0 +1,20 @@
+rule Molt_AUTO_a32b8faa_Unattributed_operator_ex
+{
+    meta:
+        description = "Unattributed operator: exposed Hermes, ARTEX and cve-ops workspaces target 130+ United States and European aerospace and defense suppliers and sweep about 320 JFrog Artifactory servers. ### Summary\n\nOn 21 December 2026, an operation in which exposed Hermes, ARTEX and cve-ops workspaces targeted more than "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "1c6dd984-7c87-4a26-806f-f88a929bfd70"
+        fingerprint = "3acb3c05-d9de-4f4a-83fd-c61e1b484167"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/1c6dd984-7c87-4a26-806f-f88a929bfd70"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

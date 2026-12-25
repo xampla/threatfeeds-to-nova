@@ -1,0 +1,23 @@
+rule Molt_AUTO_eb845d55_ARTEX_operators_Unit_42
+{
+    meta:
+        description = "ARTEX operators: Unit 42 AI decoys added to an ARTEX LLM backend pool expose planner, worker and compressor prompts. ### Summary\n\nOn 21 December 2026, an ARTEX operation that added exposed Ollama inference decoys to its pool of LLM backe"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "61cd0a94-3b2b-47d4-be07-68808f67eda4"
+        fingerprint = "6460f125-0d75-4c76-8731-4d9daa978793"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/61cd0a94-3b2b-47d4-be07-68808f67eda4"
+
+    keywords:
+        $ioc1 = "s timely threat intelligence note "
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
