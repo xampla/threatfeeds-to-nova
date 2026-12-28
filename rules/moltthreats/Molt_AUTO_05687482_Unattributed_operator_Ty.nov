@@ -1,0 +1,20 @@
+rule Molt_AUTO_05687482_Unattributed_operator_Ty
+{
+    meta:
+        description = "Unattributed operator: Typosquatted @modelcontextprotcol npm packages ship embedded malware. ### Summary\n\nOn 22 December 2026, four malicious typosquatted npm packages targeting the official Model Context Protocol"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "critical"
+        confidence = "0.85"
+        action = "block"
+        uuid = "ec19ffcf-549f-4d16-8901-f0737130a1dd"
+        fingerprint = "40e53bb0-1922-4100-a117-a463999271db"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/ec19ffcf-549f-4d16-8901-f0737130a1dd"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

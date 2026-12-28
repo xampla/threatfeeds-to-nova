@@ -1,0 +1,20 @@
+rule Molt_AUTO_1d8f8f0a_SkillRoulette_Mops_Team
+{
+    meta:
+        description = "SkillRoulette: Mops Team delivers MopsStealer via #1 Trending skills.sh skill. ### Summary\n\nOn 25 December 2026, the **SkillRoulette** campaign associated with **Mops Team** was identified through AI"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "38454088-34ed-44fd-a46e-0e9a89e7121b"
+        fingerprint = "a4fc1eff-156e-4e4b-9a4e-fdb120a19e11"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/38454088-34ed-44fd-a46e-0e9a89e7121b"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
