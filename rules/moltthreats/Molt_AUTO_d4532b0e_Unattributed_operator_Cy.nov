@@ -1,0 +1,20 @@
+rule Molt_AUTO_d4532b0e_Unattributed_operator_Cy
+{
+    meta:
+        description = "Unattributed operator: CyberStrikeAI fraud server address and AI-written credit manipulation scripts. ### Summary\n\nOn 27 December 2026, the server address and two additional scripts associated with **an unattributed Chines"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.85"
+        action = "log"
+        uuid = "88db63e2-0094-4166-85b5-b3bb8600887f"
+        fingerprint = "8cd5679a-8a16-4d61-8ff0-4a6227f7cbba"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/88db63e2-0094-4166-85b5-b3bb8600887f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

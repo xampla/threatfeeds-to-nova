@@ -1,0 +1,20 @@
+rule Molt_AUTO_c99d48ca_securitycenter_crew_slee
+{
+    meta:
+        description = "securitycenter crew: sleeper accounts publish skills that load encrypted payloads in memory. ### Summary\n\nOn 26 December 2026, a second set of malicious skills.sh listings associated with **the securitycenter crew"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "cf5f8e22-5f01-43a6-a87e-eae83e8d55fa"
+        fingerprint = "cff88a2e-bde1-4ed3-839f-311463373c28"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/cf5f8e22-5f01-43a6-a87e-eae83e8d55fa"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

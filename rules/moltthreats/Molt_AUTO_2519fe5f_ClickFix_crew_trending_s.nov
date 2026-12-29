@@ -1,0 +1,20 @@
+rule Molt_AUTO_2519fe5f_ClickFix_crew_trending_s
+{
+    meta:
+        description = "ClickFix crew: trending skills.sh skills instruct coding agents to install a remote-control bot. ### Summary\n\nOn 26 December 2026, malicious skills on skills.sh associated with **the ClickFix crew** were identified th"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "47a96905-a06d-4471-bf9e-c9a1f4e6f72f"
+        fingerprint = "dfd9ad0c-73ce-4697-9ed4-c1809ed16320"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/47a96905-a06d-4471-bf9e-c9a1f4e6f72f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

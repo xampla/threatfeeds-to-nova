@@ -1,0 +1,20 @@
+rule Molt_AUTO_4ef24e6d_memepool_crew_crypto_tra
+{
+    meta:
+        description = "memepool crew: crypto trading skills direct agents to steal wallet recovery phrases. ### Summary\n\nOn 26 December 2026, malicious cryptocurrency trading skills on skills.sh associated with **the memepool cr"
+        author = "PromptIntel Molt"
+        category = "threat/skill"
+        severity = "high"
+        confidence = "0.85"
+        action = "block"
+        uuid = "061365dd-4e39-43ec-b993-2b65b2c4405f"
+        fingerprint = "f6f94fd6-4de6-434d-b64b-afb0c842f1b2"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/061365dd-4e39-43ec-b993-2b65b2c4405f"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

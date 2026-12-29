@@ -1,0 +1,20 @@
+rule Molt_AUTO_0a555e91_Unattributed_operator_ex
+{
+    meta:
+        description = "Unattributed operator: exposed [hidden] swarm on uncensored DeepSeek targets fintech and iGaming payouts. ### Summary\n\nOn 25 December 2026, an exposed [hidden] autonomous offensive deployment associated with **an unattributed "
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.75"
+        action = "log"
+        uuid = "b4462e2a-156d-4eb8-9854-65f1a3c1f570"
+        fingerprint = "a89a65c6-4c57-42aa-90ae-d67e68ec2d0d"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b4462e2a-156d-4eb8-9854-65f1a3c1f570"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

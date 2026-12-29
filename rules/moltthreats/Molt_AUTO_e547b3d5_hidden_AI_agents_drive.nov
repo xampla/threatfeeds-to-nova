@@ -1,0 +1,20 @@
+rule Molt_AUTO_e547b3d5_hidden_AI_agents_drive
+{
+    meta:
+        description = "[hidden]: AI agents drive seven-day ransomware attack on Indian GovTech supplier. ### Summary\n\nOn 25 December 2026, the **[hidden]** agentic ransomware campaign associated with **an unattributed operato"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "3a2e7137-2609-4df9-ae2d-a832362e8479"
+        fingerprint = "883bedc8-9001-44f1-a2e8-0b925edb977f"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3a2e7137-2609-4df9-ae2d-a832362e8479"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

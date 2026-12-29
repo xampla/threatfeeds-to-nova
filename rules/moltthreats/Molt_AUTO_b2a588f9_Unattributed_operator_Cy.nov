@@ -1,0 +1,20 @@
+rule Molt_AUTO_b2a588f9_Unattributed_operator_Cy
+{
+    meta:
+        description = "Unattributed operator: CyberStrikeAI build with armorbreak jailbreak and auto-approving reviewer. ### Summary\n\nOn 26 December 2026, an exposed open directory running a modified CyberStrikeAI v1.7.24 associated with **a"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.75"
+        action = "block"
+        uuid = "3347c657-5170-44b0-8c08-20b86f10f2f5"
+        fingerprint = "94722bc1-ee65-4c65-88a4-a1c3b59a89d8"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/3347c657-5170-44b0-8c08-20b86f10f2f5"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

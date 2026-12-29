@@ -1,0 +1,20 @@
+rule Molt_AUTO_8734f6fe_Unattributed_operator_Cy
+{
+    meta:
+        description = "Unattributed operator: CyberStrikeAI 1.8.1 server used implant disguised as victim software, scheduled task and chisel tunnels. ### Summary\n\nOn 28 December 2026, an exposed open directory of a CyberStrikeAI 1.8.1 server associated with **an unattri"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "39b28393-73b2-4894-a372-29990f6c0ab1"
+        fingerprint = "1c87a230-4fad-4e87-9eaa-3e291a92de45"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/39b28393-73b2-4894-a372-29990f6c0ab1"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

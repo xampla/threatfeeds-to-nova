@@ -1,0 +1,20 @@
+rule Molt_AUTO_98c95650_hidden_nine_compromise
+{
+    meta:
+        description = "[hidden]: nine compromised PyPI releases ship import-time credential stealer. ### Summary\n\nOn 24 December 2026, a PyPI supply-chain compromise of the **[hidden]** LLM application framework (`[hidden"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "critical"
+        confidence = "0.85"
+        action = "block"
+        uuid = "101bbe37-9115-4739-818d-68e9f1a71fa2"
+        fingerprint = "4f702b3d-b38f-47da-b6b5-e272f6ab1ac1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/101bbe37-9115-4739-818d-68e9f1a71fa2"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

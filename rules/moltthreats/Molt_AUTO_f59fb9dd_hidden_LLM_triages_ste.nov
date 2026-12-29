@@ -1,0 +1,20 @@
+rule Molt_AUTO_f59fb9dd_hidden_LLM_triages_ste
+{
+    meta:
+        description = "[hidden]: LLM triages stealer logs and fake Kopi AI agent installer targets crypto developers. ### Summary\n\nOn 22 December 2026, a cryptocurrency and Web3 data-theft campaign associated with **[hidden] (aka BlueNoro"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "852d60b7-28f9-4add-96d7-5edbbb7fa13e"
+        fingerprint = "c977f209-dbc2-4f7b-858c-514caa1df42a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/852d60b7-28f9-4add-96d7-5edbbb7fa13e"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
