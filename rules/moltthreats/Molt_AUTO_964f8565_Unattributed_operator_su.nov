@@ -1,0 +1,20 @@
+rule Molt_AUTO_964f8565_Unattributed_operator_su
+{
+    meta:
+        description = "Unattributed operator: suspected AI agent used Jenkins to search websites for cryptocurrency wallet keys. ### Summary\n\nOn 30 December 2026, a credential-hunting intrusion associated with **an unattributed operator** was identi"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.65"
+        action = "log"
+        uuid = "26b889bf-420a-4bf8-a979-26bbf334f984"
+        fingerprint = "91460fca-e8e9-457e-81c2-3e2ebac7568c"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/26b889bf-420a-4bf8-a979-26bbf334f984"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

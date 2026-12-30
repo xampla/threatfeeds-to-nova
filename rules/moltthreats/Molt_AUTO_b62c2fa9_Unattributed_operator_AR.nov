@@ -1,0 +1,20 @@
+rule Molt_AUTO_b62c2fa9_Unattributed_operator_AR
+{
+    meta:
+        description = "Unattributed operator: ARTEX agents collected AI provider credentials from a cloud hosting provider. ### Summary\n\nOn 30 December 2026, an intrusion associated with **an unattributed operator using ARTEX** was identified t"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "critical"
+        confidence = "0.85"
+        action = "log"
+        uuid = "de50d892-a733-42e3-a515-7d47769a1ddc"
+        fingerprint = "131162b4-ce7d-43ea-8416-a4bd16f89a15"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/de50d892-a733-42e3-a515-7d47769a1ddc"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

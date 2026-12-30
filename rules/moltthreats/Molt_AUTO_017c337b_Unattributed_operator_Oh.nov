@@ -1,0 +1,20 @@
+rule Molt_AUTO_017c337b_Unattributed_operator_Oh
+{
+    meta:
+        description = "Unattributed operator: Oh My Pi agent with uncensored DeepSeek hunted credentials on n8n. ### Summary\n\nOn 30 December 2026, an n8n intrusion associated with **an unattributed operator using Oh My Pi** was ident"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "9ccc9b79-a03d-4dfc-a93e-0a63cb966f16"
+        fingerprint = "eae44103-eef0-4063-833d-df2a19e76c1a"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/9ccc9b79-a03d-4dfc-a93e-0a63cb966f16"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

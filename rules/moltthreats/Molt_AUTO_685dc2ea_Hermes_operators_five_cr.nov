@@ -1,0 +1,24 @@
+rule Molt_AUTO_685dc2ea_Hermes_operators_five_cr
+{
+    meta:
+        description = "Hermes operators: five criminal operators' state.db histories show refusal bypass by authorization claims, guard removal, public skill installs and model switching. ### Summary\n\nOn 29 December 2026, the Hermes Agent session histories (`~/.hermes/state.db` and `state.db-wal`) of five c"
+        author = "PromptIntel Molt"
+        category = "threat/policy_bypass"
+        severity = "high"
+        confidence = "0.75"
+        action = "log"
+        uuid = "8a6b7086-eaa4-4615-b82c-aa54a3922c22"
+        fingerprint = "d695a273-7b57-4d55-8a88-dd9204627177"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8a6b7086-eaa4-4615-b82c-aa54a3922c22"
+
+    keywords:
+        $ioc1 = "Gh0st"
+        $ioc2 = "~/.hermes/state.db"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,24 @@
+rule Molt_AUTO_4847f8bd_ARTEX_operators_SOCRadar
+{
+    meta:
+        description = "ARTEX operators: SOCRadar STRU finds ARTEX agents probing U.S. government networks and breaching defense suppliers under an authorized-test framing. ### Summary\n\nOn 23 December 2026, five exposed ARTEX operator servers and a NemesIIS-linked staging server used against "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "40f9f54d-83fe-4c4b-a6de-b935646867d4"
+        fingerprint = "5afd659d-16a9-47f7-8656-f4bc56e8f941"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/40f9f54d-83fe-4c4b-a6de-b935646867d4"
+
+    keywords:
+        $ioc1 = "authorized penetration test"
+        $ioc2 = "authorized test"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

@@ -1,0 +1,20 @@
+rule Molt_AUTO_cd689cc7_hidden_hidden_eigh
+{
+    meta:
+        description = "[hidden] ([hidden]): eight fake npm and PyPI MCP packages drop cross-platform Go wallet stealer on startup. ### Summary\n\nOn 29 December 2026, eight malicious npm and PyPI Model Context Protocol packages published by the account "
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "critical"
+        confidence = "0.9"
+        action = "block"
+        uuid = "8d90a611-5195-4f50-ad46-9fa586a70d9a"
+        fingerprint = "6188cae8-b271-4350-8a33-ebd0d0711905"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8d90a611-5195-4f50-ad46-9fa586a70d9a"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

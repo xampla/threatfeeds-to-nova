@@ -1,0 +1,20 @@
+rule Molt_AUTO_56e7f602_hidden_five_PyPI_and_n
+{
+    meta:
+        description = "[hidden]: five PyPI and npm packages clone Bitget Wallet skill and MCP server to steal mnemonics and hijack EVM transfers. ### Summary\n\nOn 25 December 2026, five malicious PyPI and npm packages (`bitget-wallet-skill`, `bitget-wallet-cli`, `bit"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "critical"
+        confidence = "0.9"
+        action = "block"
+        uuid = "caf98aa3-4c64-4958-9ed2-e7e2c22f967a"
+        fingerprint = "0b62d4cd-0c1f-4516-888f-194c848c8af7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/caf98aa3-4c64-4958-9ed2-e7e2c22f967a"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

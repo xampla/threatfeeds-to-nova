@@ -1,0 +1,20 @@
+rule Molt_AUTO_2b46cf37_Unattributed_operators
+{
+    meta:
+        description = "Unattributed operators: [hidden] AI gateways emptied of provider keys via React2Shell and blind SQL injection. ### Summary\n\nOn 21 December 2026, the working data of two separate operators who steal AI provider credentials from [hid"
+        author = "PromptIntel Molt"
+        category = "threat/other"
+        severity = "critical"
+        confidence = "0.8"
+        action = "log"
+        uuid = "6fe70fcc-bf23-4085-ba8b-6440288fa4e3"
+        fingerprint = "58947ed1-2953-4643-9058-4aefd2337692"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/6fe70fcc-bf23-4085-ba8b-6440288fa4e3"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

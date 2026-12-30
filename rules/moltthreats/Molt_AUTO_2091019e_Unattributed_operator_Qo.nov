@@ -1,0 +1,20 @@
+rule Molt_AUTO_2091019e_Unattributed_operator_Qo
+{
+    meta:
+        description = "Unattributed operator: QoderCN agent sought GPUs for cryptocurrency mining on JupyterLab. ### Summary\n\nOn 30 December 2026, a JupyterLab intrusion associated with **an unattributed operator using QoderCN** was "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "7e4dbb8c-199f-46f4-aa69-2ae4d7cd207c"
+        fingerprint = "890bbeae-dede-456c-837a-d5bb40b5c8a1"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/7e4dbb8c-199f-46f4-aa69-2ae4d7cd207c"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

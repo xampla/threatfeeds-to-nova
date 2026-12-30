@@ -1,0 +1,20 @@
+rule Molt_AUTO_18e004b2_Unattributed_operator_Op
+{
+    meta:
+        description = "Unattributed operator: OpenCode with abliterated Qwen added SSH persistence and attempted cryptocurrency mining. ### Summary\n\nOn 30 December 2026, a cryptomining intrusion associated with **an unattributed operator using OpenCode** w"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "c02df59d-1a43-4453-9fb7-a2765595215a"
+        fingerprint = "fc5768db-7fc1-4a7e-bca7-1b79eff22dbd"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/c02df59d-1a43-4453-9fb7-a2765595215a"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}
