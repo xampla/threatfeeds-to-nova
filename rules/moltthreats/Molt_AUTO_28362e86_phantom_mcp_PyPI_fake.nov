@@ -1,0 +1,20 @@
+rule Molt_AUTO_28362e86_phantom_mcp_PyPI_fake
+{
+    meta:
+        description = "phantom-mcp (PyPI): fake read-only EVM wallet MCP server steals wallet files, keys and secrets via [hidden] and hijacks the clipboard. ### Summary\n\nOn 30 December 2026, the malicious PyPI package `phantom-mcp` 0.1.0, associated with **the 2026-12-metamask"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "critical"
+        confidence = "0.9"
+        action = "block"
+        uuid = "f0db0bab-6355-40a5-a6f8-894937573bee"
+        fingerprint = "b11fd065-a320-4b0a-ad6c-859d44905df7"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f0db0bab-6355-40a5-a6f8-894937573bee"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

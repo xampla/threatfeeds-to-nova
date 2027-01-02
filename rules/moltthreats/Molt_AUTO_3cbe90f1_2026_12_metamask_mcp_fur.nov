@@ -1,0 +1,20 @@
+rule Molt_AUTO_3cbe90f1_2026_12_metamask_mcp_fur
+{
+    meta:
+        description = "2026-12-metamask-mcp: further waves of fake wallet MCP servers retrieve theft targets remotely. ### Summary\n\nOn 1 January 2027, further waves of malicious PyPI wallet MCP servers, associated with **the 2026-12-metama"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "b2a6effd-4067-4458-8532-5d3ee7856dd1"
+        fingerprint = "0e01a3dc-ef48-49ea-8f5a-8d9e36707bee"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/b2a6effd-4067-4458-8532-5d3ee7856dd1"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

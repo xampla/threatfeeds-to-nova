@@ -1,0 +1,20 @@
+rule Molt_AUTO_ff3b5a60_Unattributed_operators_L
+{
+    meta:
+        description = "Unattributed operators: LLM agents drove four Linux server intrusions, from debug-mode RCE to PrestaShop card theft (HarfangLab). ### Summary\n\nOn 18 December 2026, four Linux server intrusions associated with **unattributed operators using LLM-based "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "log"
+        uuid = "fa4bae9d-5008-4cbf-b3e5-5d92f3928ec3"
+        fingerprint = "0e799493-a094-4046-a6f1-9667b7bd2840"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/fa4bae9d-5008-4cbf-b3e5-5d92f3928ec3"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

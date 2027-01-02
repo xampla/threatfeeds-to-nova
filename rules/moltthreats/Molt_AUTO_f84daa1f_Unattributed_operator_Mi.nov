@@ -1,0 +1,20 @@
+rule Molt_AUTO_f84daa1f_Unattributed_operator_Mi
+{
+    meta:
+        description = "Unattributed operator: Milvus Docker latest images run recurring credential stealer. ### Summary\n\nOn 31 December 2026, malicious Docker images tagged latest in the milvusdb repositories, associated with **"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "0ca9f4be-ab31-4363-a699-c8aa16833fc8"
+        fingerprint = "dd718581-a1d8-41f1-9e79-a17e50ec8865"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/0ca9f4be-ab31-4363-a699-c8aa16833fc8"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

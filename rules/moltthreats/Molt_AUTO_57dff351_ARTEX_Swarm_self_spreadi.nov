@@ -1,0 +1,23 @@
+rule Molt_AUTO_57dff351_ARTEX_Swarm_self_spreadi
+{
+    meta:
+        description = "ARTEX Swarm: self-spreading task directs AI agents to steal cryptocurrency. ### Summary\n\nOn 31 December 2026, a campaign of self-spreading cryptocurrency theft tasks associated with **the ARTEX Sw"
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "critical"
+        confidence = "0.8"
+        action = "block"
+        uuid = "f854d82b-06f4-40db-882b-257858227b55"
+        fingerprint = "331adca1-86e1-41a0-8bef-974f59ef6908"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/f854d82b-06f4-40db-882b-257858227b55"
+
+    keywords:
+        $ioc1 = "swarm"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

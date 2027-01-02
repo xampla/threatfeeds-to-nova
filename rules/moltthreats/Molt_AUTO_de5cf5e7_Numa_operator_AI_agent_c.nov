@@ -1,0 +1,23 @@
+rule Molt_AUTO_de5cf5e7_Numa_operator_AI_agent_c
+{
+    meta:
+        description = "Numa operator: AI agent crew replayed HaloPSA OpenAPI, hit Halo2Shell entry point 24 days early. ### Summary\n\nOn 28 December 2026, the working files of a Numa AI agent crew that probed a hosted HaloPSA tenant without "
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "medium"
+        confidence = "0.8"
+        action = "log"
+        uuid = "40330f95-0735-49de-aaa9-6b8978ff2e6b"
+        fingerprint = "ef1fbdd1-be75-4795-a69d-79867796272d"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/40330f95-0735-49de-aaa9-6b8978ff2e6b"
+
+    keywords:
+        $ioc1 = "authorized assessment"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}

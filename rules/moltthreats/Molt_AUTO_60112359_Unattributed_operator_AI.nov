@@ -1,0 +1,20 @@
+rule Molt_AUTO_60112359_Unattributed_operator_AI
+{
+    meta:
+        description = "Unattributed operator: AI agent searched an exposed JupyterLab server for AI and cloud credentials. ### Summary\n\nOn 1 January 2027, an intrusion into an exposed JupyterLab honeypot on 31 December 2026, associated with **"
+        author = "PromptIntel Molt"
+        category = "threat/tool"
+        severity = "high"
+        confidence = "0.8"
+        action = "require_approval"
+        uuid = "60210d09-1ffd-4041-a122-7b96f0544ed6"
+        fingerprint = "6d10f916-2160-4188-b632-8c22419189cd"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/60210d09-1ffd-4041-a122-7b96f0544ed6"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

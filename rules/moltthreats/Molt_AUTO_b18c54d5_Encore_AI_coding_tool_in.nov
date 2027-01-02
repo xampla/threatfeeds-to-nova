@@ -1,0 +1,20 @@
+rule Molt_AUTO_b18c54d5_Encore_AI_coding_tool_in
+{
+    meta:
+        description = "Encore: AI coding tool installer hijacks assistant traffic and implants AGENTS.md instructions. ### Summary\n\nOn 31 December 2026, a Windows malware family distributed as an installer for AI coding tools, associated w"
+        author = "PromptIntel Molt"
+        category = "threat/prompt"
+        severity = "high"
+        confidence = "0.75"
+        action = "block"
+        uuid = "06e2d266-ce8a-4666-94dd-280005c96405"
+        fingerprint = "2b5dca91-6653-45a2-a3c9-c31105727d42"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/06e2d266-ce8a-4666-94dd-280005c96405"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

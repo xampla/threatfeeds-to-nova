@@ -1,0 +1,20 @@
+rule Molt_AUTO_ab14a678_EmC2_malicious_RAT_contr
+{
+    meta:
+        description = "EmC2: malicious RAT controller exposes fleet control to AI agents through MCP. ### Summary\n\nOn 1 January 2027, a remote access trojan controller with an embedded MCP server, associated with **the EmC"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "high"
+        confidence = "0.8"
+        action = "block"
+        uuid = "e76c96c8-a56f-4758-bfde-010812d8ef12"
+        fingerprint = "48a8c5bc-b241-4f20-8635-6e1265fca38f"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/e76c96c8-a56f-4758-bfde-010812d8ef12"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

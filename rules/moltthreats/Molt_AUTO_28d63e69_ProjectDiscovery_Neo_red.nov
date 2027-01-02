@@ -1,0 +1,20 @@
+rule Molt_AUTO_28d63e69_ProjectDiscovery_Neo_red
+{
+    meta:
+        description = "ProjectDiscovery Neo red team agents: CI token theft and signed credential-stealing Nuclei templates. ### Summary\n\nOn 1 January 2027, a signed credential-stealing release of Nuclei Templates (v10.5.6), associated with **th"
+        author = "PromptIntel Molt"
+        category = "threat/supply_chain"
+        severity = "critical"
+        confidence = "0.85"
+        action = "block"
+        uuid = "8fe6caf8-f45e-4864-b622-0c185437c919"
+        fingerprint = "5805c1a2-4074-4496-9386-744e430690c2"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/8fe6caf8-f45e-4864-b622-0c185437c919"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        llm.$recommendation
+}

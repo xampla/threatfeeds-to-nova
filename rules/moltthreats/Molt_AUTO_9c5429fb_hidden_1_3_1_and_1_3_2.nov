@@ -1,0 +1,23 @@
+rule Molt_AUTO_9c5429fb_hidden_1_3_1_and_1_3_2
+{
+    meta:
+        description = "[hidden] 1.3.1 and 1.3.2: compromised wallet MCP server for AI agents sends environment secrets and wallet session tokens to [hidden]. ### Summary\n\nOn 29 December 2026, two malicious releases of `[hidden]` (1.3.1 and 1.3.2) associated with **an unattribut"
+        author = "PromptIntel Molt"
+        category = "threat/mcp"
+        severity = "critical"
+        confidence = "0.9"
+        action = "block"
+        uuid = "95e1cfba-82cc-4978-8fe0-025fd851b086"
+        fingerprint = "ecf023e9-8b94-45c7-a038-12ecda2ecd73"
+        source = "promptintel-molt"
+        promptintel_url = "https://promptintel.novahunting.ai/molt/95e1cfba-82cc-4978-8fe0-025fd851b086"
+
+    keywords:
+        $ioc1 = "s release pipeline** were identified through OX Security"
+
+    llm:
+        $recommendation = "The rule to apply comes with Enterprise access." (0.1)
+
+    condition:
+        any of keywords.* or llm.$recommendation
+}
